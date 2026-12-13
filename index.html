@@ -1,0 +1,442 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球财经监控系统</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont,
+    "Microsoft YaHei", sans-serif;
+  background: #f3f5f8;
+  color: #202938;
+}
+
+header {
+  background: #172b46;
+  color: white;
+  padding: 22px 5%;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 25px;
+}
+
+header p {
+  color: #b9c7d9;
+  margin: 9px 0 0;
+  font-size: 13px;
+}
+
+.container {
+  max-width: 1250px;
+  margin: 25px auto;
+  padding: 0 18px;
+}
+
+.status {
+  background: white;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  box-shadow: 0 2px 8px #00000008;
+}
+
+.status span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  border: none;
+  background: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #475569;
+}
+
+.tab.active {
+  background: #176b50;
+  color: white;
+}
+
+.panel {
+  background: white;
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px #00000008;
+}
+
+.panel h2 {
+  font-size: 19px;
+  margin: 0 0 18px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+select, input {
+  border: 1px solid #dce2e9;
+  border-radius: 7px;
+  padding: 10px;
+  background: white;
+  font-size: 14px;
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+}
+
+.refresh {
+  border: none;
+  background: #176b50;
+  color: white;
+  border-radius: 7px;
+  padding: 10px 16px;
+}
+
+.refresh:hover {
+  background: #12543f;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.metric {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #00000008;
+}
+
+.metric small {
+  color: #64748b;
+}
+
+.metric strong {
+  display: block;
+  font-size: 20px;
+  margin-top: 12px;
+}
+
+.metric p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-bottom: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+th, td {
+  padding: 13px 12px;
+  border-bottom: 1px solid #edf0f3;
+  text-align: left;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+th {
+  background: #f5f7fa;
+  color: #526174;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.empty {
+  text-align: center;
+  color: #94a3b8;
+  padding: 45px 15px;
+  line-height: 2;
+}
+
+.tag {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 5px;
+  background: #eaf3ee;
+  color: #176b50;
+  font-size: 12px;
+}
+
+.note {
+  background: #f0f5fa;
+  color: #526174;
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 12px;
+  padding: 25px;
+}
+
+@media (max-width: 750px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  header h1 {
+    font-size: 21px;
+  }
+
+  .panel {
+    padding: 15px;
+  }
+
+  .tab {
+    flex: 1;
+    padding: 11px 8px;
+  }
+}
+
+@media (max-width: 380px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>全球财经监控系统</h1>
+  <p>财经新闻 · 宏观经济 · 全球市场数据</p>
+</header>
+
+<div class="container">
+
+  <div class="status">
+    <div>
+      <strong>系统状态：</strong>
+      <span>界面已启动，等待接入数据源</span>
+    </div>
+    <div>
+      <span id="currentTime">正在读取时间...</span>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" data-page="news">财经新闻</button>
+    <button class="tab" data-page="calendar">宏观经济日历</button>
+    <button class="tab" data-page="analysis">数据分析</button>
+  </div>
+
+  <!-- 财经新闻 -->
+
+  <section id="news" class="page">
+    <div class="panel">
+      <h2>财经新闻监控</h2>
+
+      <div class="filters">
+        <select id="newsRegion">
+          <option value="all">全部地区</option>
+          <option value="cn">中国</option>
+          <option value="us">美国</option>
+          <option value="global">全球</option>
+        </select>
+
+        <input
+          id="newsSearch"
+          type="search"
+          placeholder="搜索财经新闻..."
+        />
+
+        <button class="refresh" onclick="refreshPage()">
+          刷新
+        </button>
+      </div>
+
+      <div id="newsContent" class="empty">
+        <strong>财经新闻数据源尚未接入</strong><br>
+        后续接入财经新闻接口后，这里将自动显示最新新闻。
+      </div>
+    </div>
+  </section>
+
+  <!-- 宏观经济日历 -->
+
+  <section id="calendar" class="page" hidden>
+    <div class="grid">
+      <div class="metric">
+        <small>中国经济指标</small>
+        <strong>待接入</strong>
+        <p>PMI、CPI、PPI、GDP</p>
+      </div>
+
+      <div class="metric">
+        <small>美国经济指标</small>
+        <strong>待接入</strong>
+        <p>PCE、CPI、非农、GDP</p>
+      </div>
+
+      <div class="metric">
+        <small>全球经济指标</small>
+        <strong>待接入</strong>
+        <p>主要国家经济数据</p>
+      </div>
+
+      <div class="metric">
+        <small>更新频率</small>
+        <strong>15分钟</strong>
+        <p>后续接入自动更新服务</p>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>宏观经济日历</h2>
+
+      <div class="filters">
+        <select id="region">
+          <option value="all">全部地区</option>
+          <option value="cn">中国</option>
+          <option value="us">美国</option>
+          <option value="global">全球</option>
+        </select>
+
+        <select id="category">
+          <option value="all">全部指标</option>
+          <option value="economy">经济增长</option>
+          <option value="price">通货膨胀</option>
+          <option value="pmi">制造业与服务业</option>
+          <option value="consumption">消费与零售</option>
+          <option value="employment">就业</option>
+          <option value="interest">货币与利率</option>
+        </select>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>公布时间</th>
+              <th>地区</th>
+              <th>经济指标</th>
+              <th>前值</th>
+              <th>预期值</th>
+              <th>实际值</th>
+              <th>同比</th>
+              <th>环比</th>
+              <th>数据偏差</th>
+              <th>结论与解释</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="10" class="empty">
+                宏观经济数据源尚未接入。<br>
+                接入后自动展示公布日程和经济数据。
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note">
+        数据要求：前值、预期值、实际值、同比、环比。
+        实际值与预期值对比后，生成简短结论和市场影响解释。
+        缺失数据不自行编造。
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据分析 -->
+
+  <section id="analysis" class="page" hidden>
+    <div class="panel">
+      <h2>全球宏观经济数据分析</h2>
+
+      <div class="empty">
+        <strong>等待数据接入</strong><br>
+        后续根据真实财经新闻和经济指标生成分析。
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  全球财经监控系统 · 第一版
+</footer>
+
+<script>
+const tabs = document.querySelectorAll(".tab");
+const pages = document.querySelectorAll(".page");
+
+tabs.forEach(tab => {
+  tab.addEventListener("click", () => {
+    const target = tab.dataset.page;
+
+    tabs.forEach(item => item.classList.remove("active"));
+    tab.classList.add("active");
+
+    pages.forEach(page => {
+      page.hidden = page.id !== target;
+    });
+  });
+});
+
+function updateTime() {
+  const now = new Date();
+
+  document.getElementById("currentTime").textContent =
+    "北京时间：" +
+    now.toLocaleString("zh-CN", {
+      timeZone: "Asia/Shanghai",
+      hour12: false
+    });
+}
+
+function refreshPage() {
+  updateTime();
+  alert("当前为界面演示版本，真实财经数据接口尚未接入。");
+}
+
+updateTime();
+setInterval(updateTime, 60000);
+</script>
+
+</body>
+</html>
