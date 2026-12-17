@@ -185,6 +185,67 @@ th {
   padding: 45px 15px;
   line-height: 2;
 }
+  .news-item {
+  padding: 18px 5px;
+  border-bottom: 1px solid #edf0f3;
+}
+
+.news-item:last-child {
+  border-bottom: none;
+}
+
+.news-item h3 {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 10px;
+}
+
+.news-item h3 a {
+  color: #202938;
+  text-decoration: none;
+}
+
+.news-item h3 a:hover {
+  color: #176b50;
+}
+
+.news-meta {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.news-description {
+  color: #526174;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.news-analysis {
+  margin-top: 10px;
+  padding: 10px 12px;
+  background: #f5f7fa;
+  border-radius: 7px;
+  font-size: 12px;
+  color: #526174;
+  line-height: 1.7;
+}
+
+.news-importance {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 3px 7px;
+  border-radius: 4px;
+  background: #eaf3ee;
+  color: #176b50;
+  font-size: 11px;
+}
+
+.news-count {
+  color: #64748b;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
 
 .tag {
   display: inline-block;
@@ -289,11 +350,11 @@ footer {
         </button>
       </div>
 
-      <div id="newsContent" class="empty">
-        <strong>财经新闻数据源尚未接入</strong><br>
-        后续接入财经新闻接口后，这里将自动显示最新新闻。
-      </div>
-    </div>
+    <div id="newsContent">
+  <div id="newsList" class="empty">
+    正在加载财经新闻...
+  </div>
+</div>
   </section>
 
   <!-- 宏观经济日历 -->
@@ -402,6 +463,7 @@ footer {
 </footer>
 
 <script>
+
 const tabs = document.querySelectorAll(".tab");
 const pages = document.querySelectorAll(".page");
 
@@ -429,13 +491,173 @@ function updateTime() {
     });
 }
 
-function refreshPage() {
-  updateTime();
-  alert("当前为界面演示版本，真实财经数据接口尚未接入。");
+// 防止新闻内容中的特殊字符被当作网页代码执行
+function escapeHTML(value) {
+  return String(value || "").replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  })[char]);
 }
 
+// 格式化新闻发布时间
+function formatTime(value) {
+  if (!value) return "时间未知";
+
+  const date = new Date(value);
+
+  if (isNaN(date.getTime())) return "时间未知";
+
+  return date.toLocaleString("zh-CN", {
+    timeZone: "Asia/Shanghai",
+    hour12: false
+  });
+}
+
+let allNews = [];
+
+// 读取新闻数据
+async function loadNews() {
+  const newsList = document.getElementById("newsList");
+
+  newsList.innerHTML = '<div class="empty">正在加载财经新闻...</div>';
+
+  try {
+    const response = await fetch("data/news.json?t=" + Date.now());
+
+    if (!response.ok) {
+      throw new Error("新闻数据读取失败：" + response.status);
+    }
+
+    const data = await response.json();
+
+    allNews = Array.isArray(data.news) ? data.news : [];
+
+    renderNews();
+
+  } catch (error) {
+    console.error(error);
+
+    newsList.innerHTML = `
+      <div class="empty">
+        <strong>新闻数据加载失败</strong><br>
+        请检查 data/news.json 是否存在，或稍后重试。
+      </div>
+    `;
+  }
+}
+
+// 根据筛选条件显示新闻
+function renderNews() {
+  const newsList = document.getElementById("newsList");
+  const region = document.getElementById("newsRegion").value;
+  const keyword = document.getElementById("newsSearch").value
+    .trim()
+    .toLowerCase();
+
+  let filtered = allNews.filter(item => {
+    const text = [
+      item.title,
+      item.source,
+      item.description
+    ].join(" ").toLowerCase();
+
+    const matchesKeyword = text.includes(keyword);
+
+    const itemRegion = item.region || "全球";
+
+    const matchesRegion =
+      region === "all" ||
+      (region === "cn" && itemRegion === "中国") ||
+      (region === "us" && itemRegion === "美国") ||
+      (region === "global" && itemRegion === "全球");
+
+    return matchesKeyword && matchesRegion;
+  });
+
+  if (filtered.length === 0) {
+    newsList.innerHTML = `
+      <div class="empty">
+        没有找到符合条件的财经新闻。
+      </div>
+    `;
+    return;
+  }
+
+  let html = `
+    <div class="news-count">
+      当前显示 ${filtered.length} 条新闻
+    </div>
+  `;
+
+  filtered.forEach(item => {
+    const title = escapeHTML(item.title || "无标题");
+    const source = escapeHTML(item.source || "未知来源");
+    const description = escapeHTML(item.description || "暂无新闻摘要");
+    const importance = escapeHTML(item.importance || "待分析");
+    const analysis = escapeHTML(item.analysis || "待接入AI分析");
+    const published = escapeHTML(formatTime(item.published_at));
+    const url = item.url || "";
+
+    let linkHTML;
+
+    try {
+      const parsedURL = new URL(url);
+
+      if (parsedURL.protocol === "https:" || parsedURL.protocol === "http:") {
+        linkHTML = `<a href="${escapeHTML(parsedURL.href)}" target="_blank" rel="noopener noreferrer">${title}</a>`;
+      } else {
+        linkHTML = title;
+      }
+    } catch {
+      linkHTML = title;
+    }
+
+    html += `
+      <article class="news-item">
+        <h3>${linkHTML}</h3>
+
+        <div class="news-meta">
+          ${source} · ${published}
+        </div>
+
+        <div>
+          <span class="news-importance">${importance}</span>
+          <span class="news-meta">${escapeHTML(item.region || "全球")}</span>
+        </div>
+
+        <div class="news-description">
+          ${description}
+        </div>
+
+        <div class="news-analysis">
+          <strong>AI分析：</strong>${analysis}
+        </div>
+      </article>
+    `;
+  });
+
+  newsList.innerHTML = html;
+}
+
+// 手动刷新新闻
+async function refreshPage() {
+  updateTime();
+  await loadNews();
+}
+
+// 搜索和地区筛选
+document.getElementById("newsRegion").addEventListener("change", renderNews);
+document.getElementById("newsSearch").addEventListener("input", renderNews);
+
+// 启动页面
 updateTime();
+loadNews();
+
 setInterval(updateTime, 60000);
+
 </script>
 
 </body>
