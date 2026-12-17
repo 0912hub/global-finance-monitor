@@ -1,160 +1,221 @@
 
 import json
 import time
+import re
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
+from xml.etree import ElementTree as ET
+from email.utils import parsedate_to_datetime
+from html import unescape
 
-
-API_URL = "https://api.gdeltproject.org/api/v2/doc/doc"
-
-SEARCH_QUERY = (
-    '(economy OR inflation OR GDP OR '
-    '"interest rate" OR "central bank" OR '
-    '"monetary policy" OR "trade war" OR '
-    '"stock market" OR "oil price" OR '
-    '"unemployment" OR "retail sales" OR PMI)'
-)
 
 OUTPUT_FILE = Path("data/news.json")
 
+# 新闻来源：彭博社、路透社（Google News）、CNBC
+RSS_FEEDS = [
+    {
+        "name": "Bloomberg",
+        "url": "https://feeds.bloomberg.com/news.rss",
+        "region": "全球",
+    },
+    {
+        "name": "Reuters",
+        "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com&ceid=US:en&hl=en-US&gl=US",
+        "region": "全球",
+    },
+    {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+        "region": "美国",
+    },
+]
 
-def get_region(country):
-    country = (country or "").lower()
-
-    if country == "china":
-        return "中国"
-
-    if country in ("united states", "us"):
-        return "美国"
-
-    return "全球"
+MAX_RETRIES = 2
 
 
-def fetch_news():
-    params = {
-        "query": SEARCH_QUERY,
-        "mode": "ArtList",
-        "format": "json",
-        "maxrecords": 100,
-        "timespan": "24h",
-        "sort": "DateDesc",
-    }
+def clean_text(value):
+    if not value:
+        return ""
 
-    url = API_URL + "?" + urlencode(params)
+    value = re.sub(r"<[^>]+>", "", value)
+    return unescape(value).strip()
 
+
+def parse_date(value):
+    if not value:
+        return ""
+
+    try:
+        return parsedate_to_datetime(value).isoformat()
+    except Exception:
+        return value
+
+
+def fetch_feed(feed):
     request = Request(
-        url,
+        feed["url"],
         headers={
-            "User-Agent": "GlobalFinanceMonitor/1.0"
-        }
+            "User-Agent": "Mozilla/5.0 GlobalFinanceMonitor/1.0",
+            "Accept": "application/rss+xml, application/xml, text/xml",
+        },
     )
 
-    for attempt in range(3):
+    for attempt in range(MAX_RETRIES + 1):
         try:
-            print(f"正在请求新闻数据，第 {attempt + 1} 次...")
+            with urlopen(request, timeout=30) as response:
+                content = response.read()
 
-            with urlopen(request, timeout=60) as response:
-                raw_data = response.read().decode("utf-8")
+            root = ET.fromstring(content)
 
-            data = json.loads(raw_data)
+            items = root.findall(".//item")
 
-            if not isinstance(data, dict):
-                raise ValueError("新闻接口返回的数据格式不正确")
+            # 兼容 Atom 格式
+            if not items:
+                items = [
+                    element
+                    for element in root.iter()
+                    if element.tag.endswith("entry")
+                ]
 
-            articles = data.get("articles", [])
+            news = []
 
-            news_list = []
-            seen_urls = set()
+            for item in items:
+                title = item.findtext("title") or ""
+                link = item.findtext("link") or ""
 
-            for article in articles:
-                title = article.get("title", "").strip()
-                link = article.get("url", "").strip()
+                if not link:
+                    link_element = item.find("link")
+                    if link_element is not None:
+                        link = link_element.attrib.get("href", "")
+
+                description = (
+                    item.findtext("description")
+                    or item.findtext(
+                        "{http://www.w3.org/2005/Atom}summary"
+                    )
+                    or ""
+                )
+
+                pub_date = (
+                    item.findtext("pubDate")
+                    or item.findtext(
+                        "{http://www.w3.org/2005/Atom}published"
+                    )
+                    or item.findtext(
+                        "{http://www.w3.org/2005/Atom}updated"
+                    )
+                    or ""
+                )
+
+                title = clean_text(title)
+                link = link.strip()
 
                 if not title or not link:
                     continue
 
-                if link in seen_urls:
-                    continue
-
-                seen_urls.add(link)
-
-                news_list.append({
+                news.append({
                     "title": title,
                     "url": link,
-                    "source": article.get("domain", ""),
-                    "published_at": article.get("seendate", ""),
-                    "language": article.get("language", ""),
-                    "source_country": article.get("sourcecountry", ""),
-                    "region": get_region(
-                        article.get("sourcecountry", "")
-                    ),
+                    "source": feed["name"],
+                    "published_at": parse_date(pub_date),
+                    "language": "",
+                    "source_country": "",
+                    "region": feed["region"],
                     "importance": "待分析",
                     "analysis": "待接入AI分析",
+                    "description": clean_text(description),
                 })
 
-            return news_list
+            print(
+                f"{feed['name']}：获取 {len(news)} 条新闻"
+            )
+
+            return news
 
         except HTTPError as error:
-            if error.code == 429:
-                if attempt < 2:
-                    wait_seconds = 60 * (attempt + 1)
-                    print(
-                        f"接口限制请求，等待 {wait_seconds} 秒后重试..."
-                    )
-                    time.sleep(wait_seconds)
-                    continue
+            if error.code == 429 and attempt < MAX_RETRIES:
+                wait_time = 30 * (attempt + 1)
+                print(
+                    f"{feed['name']} 请求受限，"
+                    f"等待 {wait_time} 秒后重试"
+                )
+                time.sleep(wait_time)
+            else:
+                raise
 
-                raise RuntimeError(
-                    "GDELT 连续返回 HTTP 429，暂时无法获取新闻。"
-                ) from error
-
-            raise
-
-        except (URLError, TimeoutError) as error:
-            if attempt < 2:
-                wait_seconds = 15 * (attempt + 1)
-                print(f"网络请求失败，等待 {wait_seconds} 秒后重试...")
-                time.sleep(wait_seconds)
-                continue
-
-            raise
-
-    raise RuntimeError("新闻抓取失败")
+        except (URLError, TimeoutError):
+            if attempt < MAX_RETRIES:
+                time.sleep(10)
+            else:
+                raise
 
 
 def main():
-    print("开始抓取全球财经新闻...")
+    print("开始抓取财经新闻...")
 
-    news_list = fetch_news()
+    all_news = []
+    failed_sources = []
 
-    OUTPUT_FILE.parent.mkdir(
-        parents=True,
-        exist_ok=True
+    for feed in RSS_FEEDS:
+        try:
+            all_news.extend(fetch_feed(feed))
+        except Exception as error:
+            print(f"{feed['name']} 抓取失败：{error}")
+            failed_sources.append(feed["name"])
+
+    # 按新闻链接去重
+    unique_news = []
+    seen_urls = set()
+
+    for news in all_news:
+        url = news["url"]
+
+        if url in seen_urls:
+            continue
+
+        seen_urls.add(url)
+        unique_news.append(news)
+
+    # 按发布时间排序
+    unique_news.sort(
+        key=lambda item: item["published_at"],
+        reverse=True,
     )
 
     result = {
         "updated_at": datetime.now(
             timezone.utc
         ).isoformat(),
-        "source": "GDELT",
-        "total": len(news_list),
-        "news": news_list,
+        "source": "RSS",
+        "total": len(unique_news),
+        "failed_sources": failed_sources,
+        "news": unique_news,
     }
+
+    OUTPUT_FILE.parent.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
 
     OUTPUT_FILE.write_text(
         json.dumps(
             result,
             ensure_ascii=False,
-            indent=2
+            indent=2,
         ),
-        encoding="utf-8"
+        encoding="utf-8",
     )
 
-    print(f"抓取完成，共获取 {len(news_list)} 条新闻。")
-    print(f"数据已保存到：{OUTPUT_FILE}")
+    print("--------------------------")
+    print(f"新闻总数：{len(unique_news)}")
+    print(f"失败来源：{failed_sources}")
+    print(f"数据保存位置：{OUTPUT_FILE}")
+    print("新闻抓取完成。")
+
+    if not unique_news:
+        raise RuntimeError("所有新闻来源均未获取到新闻")
 
 
 if __name__ == "__main__":
