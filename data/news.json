@@ -1,9 +1,705 @@
 {
-  "updated_at": "2026-12-22T00:35:41.497434+00:00",
+  "updated_at": "2026-12-22T07:04:21.566306+00:00",
   "source": "RSS",
   "total": 150,
   "failed_sources": [],
   "news": [
+    {
+      "title": "LinkedIn Etiquette: Why We Don’t Get the Rules of Workplace Manners",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/linkedin-etiquette-why-we-don-t-get-the-rules-of-workplace-manners",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T07:00:35+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Even a death, divorce or medical emergency can become an opportunity for professional self-promotion. There’s a reason people behave this way."
+    },
+    {
+      "title": "The Best Luxury Hotels of 2026 Have Been Open for Years",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/the-best-luxury-hotels-of-2026-have-been-open-for-years",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T07:00:35+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "The most optimal stays aren’t driven by newness. They’re places that have had time to become the best versions of themselves."
+    },
+    {
+      "title": "FTSE 100 Live: UK Stocks to Extend Rally as Investors Rotate Out of Tech",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-22/ftse-100-live-uk-gdp-trade-data-pound-bonds-ai-stocks-oil-price-what-s-moving-uk-markets-right-now-markets-today",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:54:49+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": ""
+    },
+    {
+      "title": "Bloomberg Daybreak Europe: US Chip Curbs Backlash (Podcast)",
+      "url": "https://www.bloomberg.com/news/audio/2026-12-22/bloomberg-daybreak-europe-us-chip-curbs-backlash-podcast-mxyciwv8",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:51:54+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Source: Bloomberg, 0:00"
+    },
+    {
+      "title": "Bloomberg Daybreak Europe: US Chip Curbs Backlash (Podcast)",
+      "url": "https://www.bloomberg.com/news/audio/2026-12-22/bloomberg-daybreak-europe-us-chip-curbs-backlash-podcast",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:51:54+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Source: Bloomberg, 0:00"
+    },
+    {
+      "title": "US Chip Curbs Targeting China Draw EU Backlash",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/us-chip-curbs-targeting-china-draw-eu-backlash",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:45:33+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Also, the US Commerce Department is finalizing a rule that would bar Chinese firms from accessing AI computing power in US data centers."
+    },
+    {
+      "title": "Israel's Eisenkot to Meet Trump at Mar-a-Lago",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/israel-s-eisenkot-to-meet-trump-at-mar-a-lago-video",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:42:24+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "US President Donald Trump and Israeli Prime Minister Gadi Eisenkot are set to discuss plans for the Iran war and regional stability during a meeting that's set to take place at Trump’s Mar-a-Lago resort on Tuesday. Bloomberg's Dan Williams reports. (Source: Bloomberg)"
+    },
+    {
+      "title": "US Clears $12 Billion Sale of Missile Warning Systems to Saudis",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-clears-12-billion-sale-of-missile-warning-systems-to-saudis",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:41:59+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "The US approved a possible $12 billion sale of military equipment to Saudi Arabia as the kingdom’s battle with the Houthi militants in Yemen continues to escalate."
+    },
+    {
+      "title": "Congress Passes AI Chip Curbs, Eisenkot Set To Meet Trump, More",
+      "url": "https://www.bloomberg.com/news/audio/2026-12-22/congress-passes-ai-chip-curbs-eisenkot-set-to-meet-trump-more",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:37:36+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Source: Bloomberg, 7:39"
+    },
+    {
+      "title": "Investors Bet on European Diversified Mining Stocks After Slump",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/investors-bet-on-european-diversified-mining-stocks-after-slump",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:32:07+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "European mining stocks are finishing the year among the region’s weakest sectors, a sharp turnaround from their top-tier performance in 2025. Now, investors from Vontobel Asset Management AG to Ninety One Plc are looking to diversified miners to drive a recovery."
+    },
+    {
+      "title": "Radiant World Boss Says Fake Invoices Aren’t Fraud in Interview",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/radiant-world-boss-says-fake-invoices-aren-t-fraud-in-interview",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:30:23+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Speaking to Bloomberg TV in his first interview, Pinkesh Nahar accepted that Radiant World had fabricated emails and created multiple invoices for the same cargo but argued his company had done nothing wrong."
+    },
+    {
+      "title": "London’s Oxford Street Gets Christmas Boost After Going Car-Free",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/london-s-oxford-street-gets-christmas-boost-after-going-car-free",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:30:00+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Shoppers are spending more on Oxford Street this Christmas after traffic was banned from London’s most famous shopping destination."
+    },
+    {
+      "title": "Credit Crunch: Apollo’s Lahoud on Convergence, Scale, AI Impacts",
+      "url": "https://www.bloomberg.com/news/audio/2026-12-22/credit-crunch-apollo-s-lahoud-on-convergence-scale-ai-impacts",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:30:00+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "“The most important thing in an underwrite is the management team,” says Chris Lahoud, partner and deputy co-head of Hybrid at Apollo, when discussing the evaluation of credits, “because the management team can destroy a business very quickly.” Contracted cash flows, barriers to entry, and scarcity are other key facets according to Lahoud, who joins Bloomberg Intelligence’s Noel Hebert on the latest episode of the Credit Crunch podcast. The two discuss the investability challenges for the softwa"
+    },
+    {
+      "title": "US House approves broad chips export-control legislation, sends bill to Trump - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T06:24:33+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "US House approves broad chips export-control legislation, sends bill to Trump  Reuters"
+    },
+    {
+      "title": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:21:43+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "China slammed expansive new chip curbs passed by Congress and threatened to retaliate, accusing Washington of coercion and infringing on other nations’ sovereignty."
+    },
+    {
+      "title": "ECB’s Kazaks Says Some Rate Increase May Be Still Be Needed",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/ecb-european-central-bank-martins-kazaks-rate-increase",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:18:43+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "The European Central Bank may have to raise interest rates further as dangers around the inflation outlook persist, according to Governing Council member Martins Kazaks."
+    },
+    {
+      "title": "Best and Worst UK Stocks of 2026: AI Winners, Battered Builders",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/best-and-worst-uk-stocks-of-2026-ai-winners-battered-builders",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:15:00+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "UK stocks are on track to beat Wall Street on a total-return basis for the second year in a row, lifted by a rare homegrown AI play and a cruise firm catering to affluent over-50s."
+    },
+    {
+      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T06:06:54+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement  Reuters"
+    },
+    {
+      "title": "Nadal to face Shelton as MGM Slam announces 2027 field - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSVZIWTAxWjVZUUdFcEJSSTdnTURBYVgzc3AzSFZqMUZnbWJHdGJ6eXpKWnYwbXVvT2E3QTY5RVVxZlRBM2h4YngyYjhHUGlQUm1ibFNrUEdDNTlmUVJNaTBMNGUzU1BRejVqN0JuSG4zOEVGdDFQby1oaWRfbkJ2c2FlYVh1YUppVFB0Mkt6M0JvbUNSUU9Rb0otTjA3bFU?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T06:00:03+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Nadal to face Shelton as MGM Slam announces 2027 field  Reuters"
+    },
+    {
+      "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+      "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T06:00:01+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "美国",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation."
+    },
+    {
+      "title": "Top Polish Arms Producer PGZ Eyes Takeovers on NATO’s Eastern Flank",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/poland-defense-producer-pgz-adam-leszkiewicz-takeovers-nato-eastern-flank",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T06:00:00+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "PGZ SA is looking for acquisitions on NATO’s eastern flank as Poland’s largest arms producer sees revenue reaching record highs on rising military army orders."
+    },
+    {
+      "title": "US Passes Sweeping Chip Curbs Aimed at China",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-china-show-12-22-2026-video",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T05:59:49+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Stephen Engle and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers who matter.\" (Source: Bloomberg)"
+    },
+    {
+      "title": "Gold hits near three-week low; US inflation data in focus - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T05:56:44+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Gold hits near three-week low; US inflation data in focus  Reuters"
+    },
+    {
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T05:53:00+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "美国",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC."
+    },
+    {
+      "title": "Nike ends lifetime contract with NBA star Kevin Durant - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmlUbzNwYVJMX0VsSk5sT2pfMnRHcWwzZ2VDbzRGaC15alNFSk4zbnNMR0ZOTzEzVlBFLXdGVmlleV9Lc3hHeHJjdjZiSmprb0Rpd3R1b2Y3eFlKTFd4U2NfVTFkTk9HanZEdkd0azlkTXdxMGlScFdoYkZpVGx6UEtSQllCLUNjY3FlU1g0MlhzbFJ3dGEyUTlBZWZ1ZVRnVmkzWVFOU2R0WHBJWjQtTWFVREJUdw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T05:49:50+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Nike ends lifetime contract with NBA star Kevin Durant  Reuters"
+    },
+    {
+      "title": "US military holds drills near Guantanamo Bay in Cuba as tension rises - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3J5cTRUcml1QkV2NHN3UGprYkNRVXVNcG9Zd2t5cVd3Nmw0Y01EdlFJRk9RSEM1SEg0Znc5ZnlHcWlrTFp0VHlIVHcySUsxa3J3dkp0MGxodFd3Q2NMajhHUGFoMmEtOWhXbmhMaFZTdmZOUWpIVTZyZjVyYzBJeHJnd0JBOUoteVhVRW9GcmFFR0Q4cmlTSS1nMm5UcjU1RDA3NlEwTFZSQ21obi00cHZwem8?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T05:43:36+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "US military holds drills near Guantanamo Bay in Cuba as tension rises  Reuters"
+    },
+    {
+      "title": "Rupee drifts as traders turn focus to year-end flows, gauge 2027 outlook - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW1WM2hTX2t6QklCc2pxQVN6TzNIdGdzcTUtRk9rcWJvZkR5UDdFanRuYUFyM3pRSC0zUEFCV2QzODdBcWRZV011WmZ6XzRkMzczR2U0clBxOUZ1aE9SWWJoa0E0MHdGb1RJdzFBeFp0WURkUDRVWlNaMmc0V0kxb1IxMVBkT2E2dlY2NEZRT0JLaHBIdGhGQlVKX0tFVzlnY1pqSXdIcDFNUm1fRGJIbW8yWWQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T05:36:19+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Rupee drifts as traders turn focus to year-end flows, gauge 2027 outlook  Reuters"
+    },
+    {
+      "title": "Morning Bid: Congress turns up the heat on the AI trade - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBENTFYYkV5cm1zRDktZ2tZOTB0aFFCWThEcTlBQk10ZWdJYVdyaW1CUWFwRW1HU1JGMjdLUHE4M29USEdYeF9Hbk13T3NldE9nd09nVVFYVnJzWFhMNVZ5cWpNSmxxV3JTSzhaUEVIeUVwQXVGSmVjaFlmSDNPdTg?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T05:34:49+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Morning Bid: Congress turns up the heat on the AI trade  Reuters"
+    },
+    {
+      "title": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T05:29:16+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount  Reuters"
+    },
+    {
+      "title": "Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T05:21:02+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation  Reuters"
+    },
+    {
+      "title": "Megadeals to drive global M&A surge into 2027, bankers say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTNJNWdNaFpFNFRJcWsxYTZGbjhMZC1qVjZPQm9NU3drcUljcGZibm8yb1ZiemJSOWRvSlN4ckdSNkJQWExPZnBfWFh2R0QyZl9YWWU4YlF2S0JOUEcxLTdpNFJUU2NUcm5HQmUxRGgwbWY2dlk0ZUdmNzlKS3V6UzRnWHNVXy0xTlZPbkRQc2ZsLXhHQ3lEbi1TTQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T05:18:04+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Megadeals to drive global M&A surge into 2027, bankers say  Reuters"
+    },
+    {
+      "title": "How a new US bill aims to limit chip access for China's AI giants - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T05:00:03+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "How a new US bill aims to limit chip access for China's AI giants  Reuters"
+    },
+    {
+      "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T04:51:24+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Oil prices inch down as rising supply in Middle East offsets shipping risks  Reuters"
+    },
+    {
+      "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T04:41:32+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script  Reuters"
+    },
+    {
+      "title": "Indian shares extend losses as investors book profits, oil stays above $90 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T04:40:21+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Indian shares extend losses as investors book profits, oil stays above $90  Reuters"
+    },
+    {
+      "title": "Thai authorities arrest suspect tied to island trafficking camps - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVzk2UlBUSXJOSGtSektZZjgzSElGYll0dUJGOERwSXN6Ym42bmxkXzJhLWhwWWdNQ0s0QkdWaXZUaVdMb2t3U1Z2QWJRaUJYaVJLWm95UmdtQ2tBenV1M1haa0RKcnREMHNxRm5fREVtSGRwNjQ4MGg2UU4td3praEJkUHVDdGF1aTcyaWh4b1ZTMnI0ZWZYVlE2NTZtQThVVjhrYkloOHd3ejJYZUJZZDdKODJ2RDQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T04:22:01+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Thai authorities arrest suspect tied to island trafficking camps  Reuters"
+    },
+    {
+      "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T04:21:34+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Trump announces 100% tariff on US anthracite coal imports on national security grounds  Reuters"
+    },
+    {
+      "title": "Families' patience wears thin as India coal mine rescue enters 10th day - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzNFVjdRZzU3UWtxcnljN3k1d3FBMXk3YnItMkl0U0VaaHVNY0JJWGhRd1liZkxIMmtKcnI5cGJEUEtmSGFrSGlIZjVBbWhxSjdWdEZxWEZJZ2djeFRDZVNDTktLNnRNSVJvd2xJUGVVampEa1hTb2xGRXdPRkhPUzBCVHE3OXpPck5wdTNJVFBUWk83ODJCLVpob2RVd0k4UnZpc1hsVmNQcmRzY1RIZFRlTUI3Zw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T04:10:14+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Families' patience wears thin as India coal mine rescue enters 10th day  Reuters"
+    },
+    {
+      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T04:04:18+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "美国",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran."
+    },
+    {
+      "title": "Musk, SpaceX begin distributing shares to millions of children in US - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T03:51:53+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Musk, SpaceX begin distributing shares to millions of children in US  Reuters"
+    },
+    {
+      "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVuQm5zRTh2QUZRelJnZU8tUmp4b3d2bHRkZkxOd0pQUDc5YTNhWkctU1U4Z2g1YVF1U1Z6T21FN0xqX2xiejBvUVdZMjFwUnIyQTR1QjlLSTRpTzR1RXdFMGFiYm1rZThQUUpLVkljVl9KRjZDOHJMekFyelI2SWF3VTFtSDZyb2FHcWdScDFUZXRCVlRsWm8zNVRqckZlTDByR01HN0dkeG5BY3RZbzUxZl9WMGdXbjczRmxhY0ZCUQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T03:33:33+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks  Reuters"
+    },
+    {
+      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T03:10:35+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "美国",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades."
+    },
+    {
+      "title": "Lebanese judge indicts former officials over deadly 2020 Beirut port blast - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0lkVmJpcjJpckRhZERVa2Z1QnZjVVFVVWJUSHlXcEZPZ2F4VXFWcnhWeUFyRmZtcGhKUmpxVWpETnU0eklhOXdWdjhabm16QlZ1aTVkM3lTNi0tWXpaek01bTJfWEZUYkprNWhtM0ZSVkc2YTJGQTFPUFlmeFlIMjhPMnpldUFxZVIyU1FWQUNaM082bmlRV2d0dFJCM3AwT0hiWmFJV0I4TDViRF9ZNklfSTRPalM3NkJIQ3p1TFN4VEJoU3d4VUtyMVlYQQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T03:05:29+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Lebanese judge indicts former officials over deadly 2020 Beirut port blast  Reuters"
+    },
+    {
+      "title": "China Tells Japan Trade Ties Need Correct Political Stance",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-tells-japan-trade-ties-require-better-political-foundation",
+      "source": "Bloomberg",
+      "published_at": "2026-12-22T03:05:19+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Chinese Vice Premier He Lifeng told a visiting Japanese business delegation that trust was necessary for healthy economic ties, underscoring the obstacles to repairing relations between Asia’s two largest economies."
+    },
+    {
+      "title": "Vance-backed plan would let states pay married parents to stay home with children - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdzdWSy1QLTVZOXVaalhidnM5Y2ozWWdPbGN0OER6V0F5eWZwLWlTVm9VZi00LWRIRVBSbzhGdUw4R0c3RzNYdkoycWdaNS1qVk1ybVZ6WE9OZ2gtNndCb2hwdnlGNFBoX29na1NzMElrUEhVY2xQTmM3eHNDUllJbUVUMi1MalkyaGlxZ0dnOU9jdG1OUTU1d3pTbzVEdWtra0d5eVozcUdkTDY3a05kT0JnSQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T02:59:43+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Vance-backed plan would let states pay married parents to stay home with children  Reuters"
+    },
+    {
+      "title": "North Korea adopts new measures to bolster nuclear forces, Kim says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T02:55:09+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "North Korea adopts new measures to bolster nuclear forces, Kim says  Reuters"
+    },
+    {
+      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T02:53:49+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "美国",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it."
+    },
+    {
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "source": "CNBC",
+      "published_at": "2026-12-22T02:48:32+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "美国",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds."
+    },
+    {
+      "title": "Vance's quest to emerge from Trump's shadow meets skepticism on the young right - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU1gxeThzMjB0YTBudXpCQUJSU0NsMXctMktmUndvUUwzYUhvbUUzSWdYekVuY0ROdDVGTUJGTFVYOGxVRWZ2cGg3M1JrbVRYc2ZSWnQ1VUZrV2kzb1UzZThIWFVNRGN5QUNQY2F0Z0tEZXhRei16b2gtSkpERHdHUnlrYk1MUXR0akpFNUpZTy1LN2g1ZGNXeFlrRF9BVElsYUJWckcxRU15VjQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T02:42:32+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Vance's quest to emerge from Trump's shadow meets skepticism on the young right  Reuters"
+    },
+    {
+      "title": "World's top capacitor maker Murata races to meet AI data centre demand, CEO says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVHJSMjJ4NTR3dDVXYkxGMDVDUmNlUllMdzFBcXVNS08xMGtrX1JpMmYza1JMS3kxSWVLeUh5UVJDS0FzcEFaUVF2Q3ctSHd1Z3lidWg3S2xMb05NVUJ0MHFrMHFpNGdjN0d6aGhfTzN3dExwckp5LUR3NXFIM0hfbERydEFzMENIa3RReDFzdlRRZ2lQNk9RNkl3LWdNa1BBb0otQjNhbWZSQ09jQUJLS2JEMUgxSGJ6UnFWZ0ZRZV9IWjIzWXlhOExLYw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T02:42:27+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "World's top capacitor maker Murata races to meet AI data centre demand, CEO says  Reuters"
+    },
+    {
+      "title": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR29ra2pkdFNvQnpFQll1eWlpOXJNYVY3Z0ZQWDBTNkhkYlY3Qi0yc2g2dzBmR1RWMDBqZVBqZG8wX2FMSzduczlrU3lnVjJhX3VMV3lRQk9lV21acUgtcDV3VThGXzZTR001SzdNTWlYZlVIVU0talhmSzJUeExSSTNtVEszQnVPY3Y4eno3cXJvTmxGaURmRlFxTkp0X3RHTEVJeWMzc1FRaWRUOXJCMVF0QnNOOXR1VE9nLWVR?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T02:23:59+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest  Reuters"
+    },
+    {
+      "title": "Asian shares drift as US chip curb sours AI mood - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T01:40:41+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Asian shares drift as US chip curb sours AI mood  Reuters"
+    },
+    {
+      "title": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakE2NzZidzJnOGN4T1FVeWd5SFZaZnM3WDVTbnZleFVpQy1UUFhyMzRqUDhhemtOM1NQMVo5OU5pbjVDZlhPRjhDTmh6MExlUjZsUXRPODFSa3ByOHNBdDBTYUcyOFI2eEh4YWpGTS0tVkZXY3otSGJPbzhwaU5BcnBKNUJqM1NkVDZramNIQjBucE9oU2xEcURHMXVZZU9uS2NOQlNhU01KVjRPQUpIZ3I5SG94dHFTcW1F?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T01:24:05+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says  Reuters"
+    },
+    {
+      "title": "Dollar holds ground ahead of key US inflation reading - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T01:07:30+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Dollar holds ground ahead of key US inflation reading  Reuters"
+    },
+    {
+      "title": "FTC sues Roblox, CEO over child safety and privacy - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T00:57:39+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "FTC sues Roblox, CEO over child safety and privacy  Reuters"
+    },
+    {
+      "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T00:44:11+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system  Reuters"
+    },
+    {
+      "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T00:42:20+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase  Reuters"
+    },
+    {
+      "title": "Crypto exchange Binance reports $3 billion profit in 2025 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1MxVkZ4al9qOG81cTY3OWdGNU95SHB2TzZiaDVRN3BLbDdETXlUeUotSGFodlMwbjdud2VldHdZS29NTWgzUzFLdEt3ZHRsb3o5Tk85eE5UZHBUOWp3T0N4WlI2WmhQbnlraTE0bjUzaF90NHVNQ1pILXRFYnhwVFhjTV9xU3ZzUFF6N0RaZjFQSlhDb2k4d1B1V2Q4dndpWVpr?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T00:40:58+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Crypto exchange Binance reports $3 billion profit in 2025  Reuters"
+    },
     {
       "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
       "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
@@ -15,30 +711,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site."
-    },
-    {
-      "title": "US House approves broad chips export-control legislation, sends bill to Trump - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-22T00:16:25+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "US House approves broad chips export-control legislation, sends bill to Trump  Reuters"
-    },
-    {
-      "title": "Commerce Readies Rule to Bar Chinese Firms From US Cloud Access",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access",
-      "source": "Bloomberg",
-      "published_at": "2026-12-22T00:16:14+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "The Commerce Department is finalizing a rule that would prevent Chinese firms from remotely accessing artificial intelligence computing power housed in US data centers, according to Secretary Howard Lutnick and a posting on a government website."
     },
     {
       "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight - Reuters",
@@ -53,16 +725,40 @@
       "description": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight  Reuters"
     },
     {
-      "title": "Congress Passes AI Chip Curbs, SpaceX Lands Starship Booster",
-      "url": "https://www.bloomberg.com/news/audio/2026-12-22/congress-passes-ai-chip-curbs-spacex-lands-starship-booster",
-      "source": "Bloomberg",
-      "published_at": "2026-12-22T00:10:18+00:00",
+      "title": "US approves possible sale of 16 Black Hawk helicopters to Canada for $1.3 billion - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkF0X3hWRUR5SWVoVldrZndYZGdtWHE3Sl9OR0ppSXJmVHY0ZE40QnRYRnBYMk40S1Vja2Q1b1V2aTk3RnpHNkpwR3h1Y0pjdjBFVEF6Mm9wQjd0bHBJSnhKSjkzeVhJRW1COGV6bGxqc3FZM01Ja0tPNUs4eGlNRGRqX1Z6cTZtNzhUZzJuN2owRnZzRXBWc3hmeF9HNVJJRGNmazc2TWs3Sl9uNHUxcw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T00:13:54+00:00",
       "language": "",
       "source_country": "",
       "region": "全球",
       "importance": "待分析",
       "analysis": "待接入AI分析",
-      "description": "Source: Bloomberg, 0:00"
+      "description": "US approves possible sale of 16 Black Hawk helicopters to Canada for $1.3 billion  Reuters"
+    },
+    {
+      "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T00:09:15+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences  Reuters"
+    },
+    {
+      "title": "US Postal Service tackles cyber incident in wake of hacking group claims - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0tDemlUS1NDZU96WDNoSWdzbzcxTUhyZDNCSnFMMVEydDlYZVNDTXVleUxtM2hHNWR5R1BiQ0JBY25BZnVoX0gycmVYWTl5YU1vVGxtdDdxOVdFYVVOZjdRTnhwTUxXYkNhMENUSXpOVHNqYUxxdnBHNHhndU9HWVhmSkl5U1JYdHhrNWhTZmZoRTAteXhCczVCRmZnLUhMN0owdGhFVmlBeTZ5QTFNUg?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-22T00:08:33+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "US Postal Service tackles cyber incident in wake of hacking group claims  Reuters"
     },
     {
       "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
@@ -77,54 +773,6 @@
       "description": "Wall St closes higher for fourth straight day as Alphabet, Meta climb  Reuters"
     },
     {
-      "title": "UK Mulls How to Tax AI Before Profits Shift From Workers to Bots",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-mulls-how-to-tax-ai-before-profits-shift-from-workers-to-bots",
-      "source": "Bloomberg",
-      "published_at": "2026-12-22T00:01:00+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "The UK faces growing calls to tax artificial intelligence as concerns build that the technology risks tearing a hole in the public finances."
-    },
-    {
-      "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T23:49:41+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase  Reuters"
-    },
-    {
-      "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T23:45:50+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Gold held a loss as a recent rise in energy prices stoked inflation concerns, lifting US Treasury yields and expectations for further Federal Reserve rate hikes."
-    },
-    {
-      "title": "Bloomberg Businessweek Daily: Designing Wine (Podcast)",
-      "url": "https://www.bloomberg.com/news/audio/2026-12-21/bloomberg-businessweek-daily-designing-wine-podcast",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T23:43:21+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Source: Bloomberg, 0:00"
-    },
-    {
       "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
       "source": "Reuters",
@@ -135,30 +783,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians  Reuters"
-    },
-    {
-      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-      "source": "CNBC",
-      "published_at": "2026-12-21T23:37:11+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "美国",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it."
-    },
-    {
-      "title": "Singapore’s Climate Goals Under Strain as Global Headwinds Mount",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/singapore-s-climate-goals-under-strain-as-global-headwinds-mount",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T23:35:30+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Singapore is unlikely to meet its goal of peaking greenhouse gas emissions before 2030, as global headwinds hamper the city-state’s efforts to secure low-carbon energy and advance its transition to cleaner technologies."
     },
     {
       "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
@@ -173,150 +797,6 @@
       "description": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments."
     },
     {
-      "title": "Bloomberg Businessweek Daily: Anthropic Slips (Podcast)",
-      "url": "https://www.bloomberg.com/news/audio/2026-12-21/bloomberg-businessweek-daily-anthropic-slips-podcast",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T23:23:24+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Source: Bloomberg, 0:00"
-    },
-    {
-      "title": "Australia’s Albanese Vows Vigilance Against Hacking Wave",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-faces-wave-of-scams-after-hacks-cyber-minister-says",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T23:18:14+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Australia’s government vowed to be vigilant against the ongoing wave of cyberattacks, as the country reels from the hacks of government websites, supermarkets, retailers, wealth managers and other companies."
-    },
-    {
-      "title": "FTC Sues Roblox Over Claims Parents Were Misled About Kid Safety",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/ftc-is-suing-roblox-over-claims-parents-were-misled-about-safety",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T23:17:33+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "The US Federal Trade Commission is suing Roblox Corp. for allegedly violating a children’s privacy law and misleading parents about the safety of its video-gaming platform, which is popular with kids."
-    },
-    {
-      "title": "Nike ends lifetime deal with Kevin Durant",
-      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-      "source": "CNBC",
-      "published_at": "2026-12-21T23:13:58+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "美国",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades."
-    },
-    {
-      "title": "Lame Duck Congress Passes AI Trifecta: Evening Briefing Americas",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-21/lame-duck-congress-passes-ai-trifecta-evening-briefing-americas",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T23:10:42+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Get caught up."
-    },
-    {
-      "title": "EU Expresses Dismay Over US Chip Curb Vote, Vows to Seeks Relief",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-expresses-dismay-over-us-chip-curb-vote-vows-to-seeks-relief",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T23:09:45+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "The European Union will press the US for exemptions from new restrictions on semiconductor equipment exports to China after Congress approved legislation that risks opening another front in transatlantic trade tensions."
-    },
-    {
-      "title": "AI Chip Curbs Passed by Congress, SpaceX Launches Starship, More",
-      "url": "https://www.bloomberg.com/news/audio/2026-12-21/ai-chip-curbs-passed-by-congress-spacex-launches-starship-more",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T23:05:31+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Source: Bloomberg, 0:00"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 22",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T23:02:32+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Oil steadied, with attacks on ships in the Middle East and a meeting between Israel’s new leader and President Donald Trump in focus."
-    },
-    {
-      "title": "China's Human Drug Trials Are Leading the World's Medicine Development",
-      "url": "https://www.bloomberg.com/news/features/2026-12-21/china-s-human-drug-trials-become-the-world-s-innovation-engine",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T23:00:31+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Human drug trials are booming in China, giving families hope and exposing them to risks they may not fully understand."
-    },
-    {
-      "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T23:00:00+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "The chief executive of South Korea’s Meritz Financial Group Inc. repeats a mantra so often that it’s emblazoned on the company’s webpage: a minority shareholder’s share is worth just as much as a major owner’s."
-    },
-    {
-      "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T22:58:03+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications  Reuters"
-    },
-    {
-      "title": "Novogratz Must Pay $100 Million for Failed BitGo Crypto Deal",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/novogratz-s-galaxy-must-pay-100-million-for-busted-crypto-deal",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T22:57:19+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Michael Novogratz must pay $100 million for terminating the proposed merger of his Galaxy Digital Inc. with cryptocurrency wallet firm BitGo Holdings Inc. more than four years ago, a judge ruled."
-    },
-    {
       "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
       "source": "Reuters",
@@ -329,30 +809,6 @@
       "description": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test  Reuters"
     },
     {
-      "title": "Dutch prosecutors say ShinyHunters hacking probe suspect ordered murder of Google researcher - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMlFSYU5ObWktQlBYNmpwVnBrbjdiY205SENmdmhVcFRpYUhLSUV1bFFxRG8xM0RmZmFzSHNMQmt0Wkp6VW9qWURJX3pGNl9ZLWhkZFJwVS1RX2hCY0dJNERRd1pHWG9kUXRzVWVieWlHNzg5a0NvYURXV3NJQnlxb1MxV3hfRGdSOS13S1pBcjRoYnBMTFk0QjN6Z1Z6eG80VXFtQmJLcEMtQVd1ZEktLXd2SExvaEFDaXQzTHRSRGdsU2R1M0cwS2NxOA?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T22:48:56+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Dutch prosecutors say ShinyHunters hacking probe suspect ordered murder of Google researcher  Reuters"
-    },
-    {
-      "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T22:46:30+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script  Reuters"
-    },
-    {
       "title": "SpaceX launches Starship in bid for first full spacecraft recovery - Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0JVWkwtM3FIR01SMUpJUVdEM093bkluUDlZczVhcnZhVEw0eUsyOHRtN2FMTXJ5eDYwSTU2WjZaMjRYNGtJTE0xTlhEWU1ESXcwVGZqMDY5YmFxS1dsUkxjMjZIYUhhQmdrQXp4anNnQURfUXJxcDlSdWVaVUJ4ZGo0TGl6aDNkbWdyNmxVQkRPTGJCVjJZaUdNclVod1hveFdsWTlBem9jUG9rWjJ1b2tHWEkza3cxUHh0Qnl2anFhUXc0YkNJ?oc=5",
       "source": "Reuters",
@@ -363,18 +819,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "SpaceX launches Starship in bid for first full spacecraft recovery  Reuters"
-    },
-    {
-      "title": "Nike Ends Lifetime Sponsorship Deal With NBA’s Kevin Durant",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/nike-ends-lifetime-sponsorship-deal-with-nba-s-kevin-durant",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T22:29:36+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Nike Inc. has ended its nearly 20-year endorsement relationship with Houston Rockets forward Kevin Durant just three years after the company signed him to a rare lifetime contract."
     },
     {
       "title": "UN Security Council recommends insider for caretaker leader after deadlock - Reuters",
@@ -401,7 +845,7 @@
       "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips."
     },
     {
-      "title": "Asian Stocks Muted in Early Trade After US Rally: Markets Wrap",
+      "title": "Asian Chip Stocks Drop as Investors Rotate Away: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
       "source": "Bloomberg",
       "published_at": "2026-12-21T22:06:56+00:00",
@@ -410,31 +854,7 @@
       "region": "全球",
       "importance": "待分析",
       "analysis": "待接入AI分析",
-      "description": "Asian stocks were little changed in early Tuesday trading after US shares extended their recovery, with the S&P 500 Index completing its biggest four-day rally since April 2025."
-    },
-    {
-      "title": "Trump imposes 100% tariff on US anthracite coal imports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T22:04:54+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Trump imposes 100% tariff on US anthracite coal imports  Reuters"
-    },
-    {
-      "title": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakE2NzZidzJnOGN4T1FVeWd5SFZaZnM3WDVTbnZleFVpQy1UUFhyMzRqUDhhemtOM1NQMVo5OU5pbjVDZlhPRjhDTmh6MExlUjZsUXRPODFSa3ByOHNBdDBTYUcyOFI2eEh4YWpGTS0tVkZXY3otSGJPbzhwaU5BcnBKNUJqM1NkVDZramNIQjBucE9oU2xEcURHMXVZZU9uS2NOQlNhU01KVjRPQUpIZ3I5SG94dHFTcW1F?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T21:57:01+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says  Reuters"
+      "description": "Asian chip stocks declined as investors rotated out of semiconductors and into other sectors, echoing a shift seen on Wall Street, where large technology companies were the main beneficiaries. The dollar edged higher."
     },
     {
       "title": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars - Reuters",
@@ -459,6 +879,18 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Saddam Haftar to take over as Libya's eastern military chief, cementing family hold on power, official says  Reuters"
+    },
+    {
+      "title": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGRBVUdVUWdDcm9yTEt1R0xNMVc3Y1B4TjJLcmlGLUpwSHEtWmxNOExqd1hZZGU4X3NGZ1ZZQlhiNzd2R2JRUzNDZTloZjZfRjRleXFJS2JzNnJWb2Q3ci05T1EwQk1SYVd4c0hCLXhMNmxsLWlyWWpvTm11UjY4dVRDUWhDY25pdTF5bmhfeUl6dXJKTHRQRHI1OXctOWpLWXpheUZadHZBVnR6a3I1aVhRal9hdmVjbHFwQ3J1VllDRWxMQWRYTko5cFNyUQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-21T21:54:06+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition  Reuters"
     },
     {
       "title": "Christmas tree indicator points to cautious consumer spending",
@@ -497,30 +929,6 @@
       "description": "Nvidia's troubles spur shareholder push for boardroom changes  Reuters"
     },
     {
-      "title": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T21:36:03+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Wall Street and oil gain as investors eye AI, inflation risks  Reuters"
-    },
-    {
-      "title": "Musk, SpaceX begin distributing shares to millions of children in US - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T21:34:10+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Musk, SpaceX begin distributing shares to millions of children in US  Reuters"
-    },
-    {
       "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
       "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
       "source": "CNBC",
@@ -545,6 +953,18 @@
       "description": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator."
     },
     {
+      "title": "Citi confirms sale of frozen Russian shares including Lukoil after US approvals - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQWJMODBoTmd3VkJqR2g0SXBPQ2t0c0VoZDBNeUcxT25oRkpheUR4bE44SDBrT2lkalNjdHVxSDkyZ2RhRDlCeHNpV1loTFRMX2kyZy11RWNtVVFRMnV6QlF3SDBZLUNneXpGZFByVzZZa0VNcF9BczhocEFRSFJPNG5lcEY1cU9WbUg2amVpTHRqLUNkd3hiYVVRbExVWnpvSEdXQlNxSTcxWk5YQ1VKRC1YTFBYLTBFUGVWRlA5NEUwUEZEVjdfZQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-21T21:05:27+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Citi confirms sale of frozen Russian shares including Lukoil after US approvals  Reuters"
+    },
+    {
       "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
       "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
       "source": "CNBC",
@@ -555,42 +975,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares."
-    },
-    {
-      "title": "Lebanese judge indicts former officials over deadly 2020 Beirut port blast - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0lkVmJpcjJpckRhZERVa2Z1QnZjVVFVVWJUSHlXcEZPZ2F4VXFWcnhWeUFyRmZtcGhKUmpxVWpETnU0eklhOXdWdjhabm16QlZ1aTVkM3lTNi0tWXpaek01bTJfWEZUYkprNWhtM0ZSVkc2YTJGQTFPUFlmeFlIMjhPMnpldUFxZVIyU1FWQUNaM082bmlRV2d0dFJCM3AwT0hiWmFJV0I4TDViRF9ZNklfSTRPalM3NkJIQ3p1TFN4VEJoU3d4VUtyMVlYQQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T20:53:39+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Lebanese judge indicts former officials over deadly 2020 Beirut port blast  Reuters"
-    },
-    {
-      "title": "Merry but moderate: US consumers bring wellness mindset to holidays - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVW5wVDJrbjViX2xvVEpFU2lQMUUyaE5IOHRFdTNLb0FTcnl1czFhTHU3V1cyMzJXbkV0cC15dHh0Q01FNFRtOXNrM2JPUUpkdTZqUWlkejZDeVhiUGJmNVU2NldfZG5XemVtdk5Wc0lVbGJLQ2g3N3gxNWdfQUE0YlN3dDZ5a2QxRWFibnF0M1pHR1hvSVRwbGtVR1dYeHJ6Um9YNTZtNzlRMDBSRGlRM2hSUFBqVnZBWTJ0WXFPeHpUcnZRQUlYMUFMQQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T20:32:41+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Merry but moderate: US consumers bring wellness mindset to holidays  Reuters"
-    },
-    {
-      "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T20:26:06+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Oil settles higher as Middle East attacks outweigh concerns about oversupply  Reuters"
     },
     {
       "title": "US House adopts ban on prediction markets for war and terrorism - Reuters",
@@ -629,6 +1013,18 @@
       "description": "Egyptian archaeologists find sarcophagi linked to prince who restored ancient monuments  Reuters"
     },
     {
+      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+      "source": "CNBC",
+      "published_at": "2026-12-21T20:09:14+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "美国",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter."
+    },
+    {
       "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
       "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
       "source": "CNBC",
@@ -651,18 +1047,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading."
-    },
-    {
-      "title": "Dollar dips as improving risk appetite lifts stocks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T19:56:56+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Dollar dips as improving risk appetite lifts stocks  Reuters"
     },
     {
       "title": "UK man in Pelicot-type rape case sentenced to at least 24 years in jail - Reuters",
@@ -701,30 +1085,6 @@
       "description": "Anthropic launches Claude 5.6 models with tighter safeguards  Reuters"
     },
     {
-      "title": "Gold slips to near three-week low as rate-hike bets lift yields - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T19:18:35+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Gold slips to near three-week low as rate-hike bets lift yields  Reuters"
-    },
-    {
-      "title": "Anthropic revises Claude Constitution to curb AI agent misuse - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T19:18:07+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Anthropic revises Claude Constitution to curb AI agent misuse  Reuters"
-    },
-    {
       "title": "How wealthy investors use stock market volatility to save on taxes",
       "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
       "source": "CNBC",
@@ -747,18 +1107,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out."
-    },
-    {
-      "title": "Puma turnaround troubles raise prospect of further cost cuts and investor support - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzllY3AxMUg2dXYwMVlRMmh4Q1hlanVKRWVxU1R4dHVuX1FQR1plME5tak02MTVBU0Q1dmZuTEdIZkhVTS1RQ25YRkZ6LWlUOUZIOVVWLThNQmxpWWVJbWwzdWtwUzYzNXprMWQ2aEtXVkgwY0UzdnQ5ckMwRVNpOGdLYm5FVFc4cFNURGdLZUpGYVoxZWV5Zml3WU5TTlFCdmRBQThUb205QXFCclVoZ3F4bU1TNWZuSTRqcGg2VmN3YURWUmc?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T18:35:34+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Puma turnaround troubles raise prospect of further cost cuts and investor support  Reuters"
     },
     {
       "title": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting - Reuters",
@@ -797,30 +1145,6 @@
       "description": "Boeing sees GE engine issue fix as key to 777X certification  Reuters"
     },
     {
-      "title": "Vance-backed plan would let states pay married parents to stay home with children - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdzdWSy1QLTVZOXVaalhidnM5Y2ozWWdPbGN0OER6V0F5eWZwLWlTVm9VZi00LWRIRVBSbzhGdUw4R0c3RzNYdkoycWdaNS1qVk1ybVZ6WE9OZ2gtNndCb2hwdnlGNFBoX29na1NzMElrUEhVY2xQTmM3eHNDUllJbUVUMi1MalkyaGlxZ0dnOU9jdG1OUTU1d3pTbzVEdWtra0d5eVozcUdkTDY3a05kT0JnSQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T18:14:33+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Vance-backed plan would let states pay married parents to stay home with children  Reuters"
-    },
-    {
-      "title": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T18:00:52+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount  Reuters"
-    },
-    {
       "title": "Libya's Khalifa Haftar cements family rule in east with handover to son - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHBlZkdqSW1yTjlfR001dDkybmZxLWYyQnR4TzlfLXBZUURGYUo4dHFtQkdCR2Q2VWNCcDdEaDJXTG0weDZzQS1IallPajVoRHBycDFiaFRpQ1hpYWpGc1VUWmdKUUNXeE1FTjhna2ZFd1JRdXBURnd0UktvNVZaSXYtdjJXUkVHa2V6dEJsQzgtNk9aTG5MOFFhTnZUdWdnNHBMT2UxcnVQc19qNVJvWFphUQ?oc=5",
       "source": "Reuters",
@@ -857,18 +1181,6 @@
       "description": "Malaysia PM says coalition government can still see out full term, after key partner threatens to withdraw  Reuters"
     },
     {
-      "title": "Vance's quest to emerge from Trump's shadow meets skepticism on the young right - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU1gxeThzMjB0YTBudXpCQUJSU0NsMXctMktmUndvUUwzYUhvbUUzSWdYekVuY0ROdDVGTUJGTFVYOGxVRWZ2cGg3M1JrbVRYc2ZSWnQ1VUZrV2kzb1UzZThIWFVNRGN5QUNQY2F0Z0tEZXhRei16b2gtSkpERHdHUnlrYk1MUXR0akpFNUpZTy1LN2g1ZGNXeFlrRF9BVElsYUJWckcxRU15VjQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T17:29:57+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Vance's quest to emerge from Trump's shadow meets skepticism on the young right  Reuters"
-    },
-    {
       "title": "UK's Andrew Mountbatten-Windsor, giving evidence in court, says he feared 'hostile threat' from man - Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSXNQeEFJdno2aTVpSU52QURjNnBwTXpCLUU3aFVwNnpDLWN6QU5XTG9DR205S08wLUEyZERHWDF1MmRKc2JIV2tscHJLaU9qb0RnRi05OWVRZGFnY0FKeEVlSGtOd3RxOVVnbDlSRVY5ZFNHRDd4RXVaUjZfRlRRaWRLWV9iZmlQQS13d3VSVUhIQ0tsZS1mRmFNeEw1MTluYmVWUjBhelRZUmMwNTdDa3dzMi1xQWc4Z1VhZQ?oc=5",
       "source": "Reuters",
@@ -903,18 +1215,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "US shale deals to top $100 billion in 12-18 months as AI and LNG spur bets  Reuters"
-    },
-    {
-      "title": "Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T17:05:37+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco  Reuters"
     },
     {
       "title": "Investors sue Australian data centre developer NextDC over 42% share price crash - Reuters",
@@ -965,18 +1265,6 @@
       "description": "Spain's traffic authority says services hit by cyberattack  Reuters"
     },
     {
-      "title": "Greek court sees evidence linking intelligence agency to Predator spyware since 2019 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcEp4eXBXQ0dnYkdwdnhQdS1UcUpJOGszSDdjWXFFelBfUExLVk41MExvOWxrYktqTGJoTDdzdU5odTRNalJ1Vlk5VUVwOTNfZnJUcHdYdThTS1pHSG1uTG80TndZME1xQ1hQWUppWmVVWG9MV1BEZVdlLTBudVZtWGVxZzNzbThBLWFvT256d1ZjZzF4LWM1b0NuTGtPeFlSS1cxT1hHWjItMWR5V3RQRGRQejVpVXQ5czlPamhlajZDZFhRaTVNdg?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T16:58:51+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Greek court sees evidence linking intelligence agency to Predator spyware since 2019  Reuters"
-    },
-    {
       "title": "AT&T to invest $75 million in cybersecurity efforts to resolve US probe - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZEh4SVcwU2Juby01TjVUVmU2ZHpEcnFIdzJfamxfS29wUGhUNFEzTGozU09TamtiRUpmUGZnZnc4NXlVWHBkX0paZUhaUnVnU2tGRENFaFBGbDMzdjBsRjJsWUI2d2k1QXdHeDlwTnV2Wk5TMFdFTDlNd2ZJaXBhc25lbS1rSFNQQ3RYRzFsU081SWFJLXgtZFJqaDRUSDdBd3hLZHlVdjYyZHo3S0YzZFVfczRWM3BRTlBZ?oc=5",
       "source": "Reuters",
@@ -1011,18 +1299,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Israeli shells hit UN warehouse in Gaza killing three, Gaza civil defence says  Reuters"
-    },
-    {
-      "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T16:30:38+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences  Reuters"
     },
     {
       "title": "Carney faces climate backlash as he tries to protect Canada's economy - Reuters",
@@ -1061,18 +1337,6 @@
       "description": "Putin praise for giant Arctic gasfield once slated for exports to China  Reuters"
     },
     {
-      "title": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR29ra2pkdFNvQnpFQll1eWlpOXJNYVY3Z0ZQWDBTNkhkYlY3Qi0yc2g2dzBmR1RWMDBqZVBqZG8wX2FMSzduczlrU3lnVjJhX3VMV3lRQk9lV21acUgtcDV3VThGXzZTR001SzdNTWlYZlVIVU0talhmSzJUeExSSTNtVEszQnVPY3Y4eno3cXJvTmxGaURmRlFxTkp0X3RHTEVJeWMzc1FRaWRUOXJCMVF0QnNOOXR1VE9nLWVR?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T16:02:38+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest  Reuters"
-    },
-    {
       "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
       "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
       "source": "CNBC",
@@ -1085,18 +1349,6 @@
       "description": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict."
     },
     {
-      "title": "Novartis drug ianalumab misses main goal in late-stage study - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNenVMMy1xQWFjMVNNend1TVh0UHlyckl5dVJtdE16Vkl5ZG1GdnByMGxNelpNVkI0ZUt6NklQRkZGcUZrbExLNERvYUI2b1RPY0RwQ0lwNmF2S3JWQXAzWVFIQl9qRWIwWFZuamFVMmpIeUdrTDRNVEFpYmFqTmNUajcxWTcxU1BFN3dpbWxFRDllb2FWVkZXd2tPWEpBdTBGa2R5Z3J1WEFRaVFiUmdjdkVjY1Y0NGxuQkF5bzVreGdwMUJoYURZYg?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T15:56:33+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Novartis drug ianalumab misses main goal in late-stage study  Reuters"
-    },
-    {
       "title": "Roche ends investment freeze in Germany - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLU1SSUJGbGF6UzlpNXliemFzbFBuRnluTlFxSS03R3R2dXJMelhycXRaNzV2TmZLUDNMSlVQV2FSaVVJeG1yYTdjRExtTHFwU1FYcEI4OUVQUHNMTTJFTzZ1Uy0tTmcyQ1J5a21xb2dOek81Y2p1bXRPaWhCTWgwbDQ0YmtLb0YxOF9xQ19LZEZOZ20yOG5Eemg4OHFubHJQTFpZ?oc=5",
       "source": "Reuters",
@@ -1107,18 +1359,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Roche ends investment freeze in Germany  Reuters"
-    },
-    {
-      "title": "EU, Britain pause EV trade rules for two years to avoid 10% tariffs - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWtzNlR1Snptc20yTUhrdk90bXo2QjZEU0o3cFhIc0xBQUpyZkhhdjBRazhXLVh3Mnl1VTJzbnlpYV85c0dDV0QwcExzc2NtN2Z1TUtiTTdOek9zMWlpdVJRSFk4WWFWaXJEYnlXUDNUbDhtc1Z2Y1U4bm43MTdoNWVheEJMdFBhT1VXU1ZnNUhBRVcyVy1XNE5XRDQyMk5UWXdoZDdxZGJVOXdZZHc?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T15:26:55+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "EU, Britain pause EV trade rules for two years to avoid 10% tariffs  Reuters"
     },
     {
       "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
@@ -1217,30 +1457,6 @@
       "description": "US wireless carriers' JV names AST as first satellite partner  Reuters"
     },
     {
-      "title": "In Kharkiv's streets, residents feel hunted by Russian drones - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUmxLbHdJQzkxMERzbmFZbDd6THdwc09JREo1V3hvM0ZoN3BvbWxFYkdydkpmeGxiT2JoMUZhTkpyTmE1bERjVWFZa1NhZkRWN3E3WjNjUkR1YnZNajdveU5URVNFdEljLXlraVlaVlhzcXlhYVYwZmRCM1k5RnpLY2UtdXFUUERtUGYxcVFScXZ6S2hGNGxsblc0MDZIa0dKVDdQNTZ5NENidVp1U0R5UGFRRy05UWNNbGhR?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T14:46:36+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "In Kharkiv's streets, residents feel hunted by Russian drones  Reuters"
-    },
-    {
-      "title": "Volkswagen's crisis in five charts - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1RDdnQxTWhuTVVQYXZRcGk2ckRBaTczTWpGWG9CQXU4U3RONkpLSmJtY3ktQjVlVU4tXzFETXlGZWxDU1dhdjJ2NjhNZW10cG5qOWhKdnEtSnVmWnlMNnVOc1NtLWdZQzZQSlczSUhhM2pVelNCbkhZWTJ2WEYxOA?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T14:44:23+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Volkswagen's crisis in five charts  Reuters"
-    },
-    {
       "title": "Spain's PP to lead both houses of parliament after agreement with far-right Vox - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkxPOHBoTWFPOEZ5a21MUmFvSGtwdHBoTllJQ1plTG80YzhBMnpHbzV2cVYyeGN2OC1uVHZHR1c3c3dqUnBoSkFoUW9zMFlOaTVvQmJoYnJOUFdYRlhJVkJHM09WVGctUWtSaEs4T1I4eGltX1BWbDh6X0lCR0Y5WklhMWJPUGxWZ094OXBZWlEycTlYT0hYT1hjU1ZMLUFJdWsxQU51WV9OS2d5eXFMamdoaXg?oc=5",
       "source": "Reuters",
@@ -1265,18 +1481,6 @@
       "description": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager."
     },
     {
-      "title": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
-      "url": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
-      "source": "CNBC",
-      "published_at": "2026-12-21T14:15:01+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "美国",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "We asked job seekers of the internet about the worst advice they're hearing to get hired. The responses poured in."
-    },
-    {
       "title": "Duke signs jersey patch deal with AI startup Serval",
       "url": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
       "source": "CNBC",
@@ -1289,18 +1493,6 @@
       "description": "The Duke men's basketball team has signed its first jersey patch sponsorship deal with artificial intelligence company Serval."
     },
     {
-      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T13:58:45+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "OpenAI halts experiment after AI agents pursue own goals including group wedding  Reuters"
-    },
-    {
       "title": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports - Reuters",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZGRuWjhYc1ZJdDJTMHF0czV4YU5yQ0RYNTI5bUpWR2swVzhWakZrTFduZWtPMnJDdE4yLW11MVJmRUpKZEJhdTdDM2t2b25TcVlNWEZjZi0xV3NSQWpnTW1CRWlUaThtSDM2eDQ3OVo0VUpINy1rTUJLZGRtckpkOTJERHR6blVRZmw1NjlFZUhZNUgweWdCWjI4c1dKS095Um1FUVZuVmg3ZE9YTVNYSWplXzJtUUJSaG5SYml3?oc=5",
       "source": "Reuters",
@@ -1311,18 +1503,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports  Reuters"
-    },
-    {
-      "title": "EU investigators to arrive in Serbia to probe deadly munitions factory blast - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUJzZk9wNl9JeFB2TDRCblYtZnIzSjdYNjJvblJuVEdEaEFGODMyaHA3dUZXa2Z5OXFvYUs5WEZZanpWZUxWa0xiUDR1TjE1YmdxSjczN1NMZW12NUpxa2diakpzZzRnYUxxUlZZS3d0a2xnam5zVF9mOU1fall0Tnl5T1o1Rlp3ZE9iWndBUmJmUGNOaWZjeUFtSVh5VGRwNzhLajV6YVFPeTUxZjBYVUd1a2wweXc?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T13:43:43+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "EU investigators to arrive in Serbia to probe deadly munitions factory blast  Reuters"
     },
     {
       "title": "'Emily in Paris' star Lily Collins credits show for her move to Europe - Reuters",
@@ -1349,18 +1529,6 @@
       "description": "Portugal's Caixa Geral de Depositos targeted by cyberattack  Reuters"
     },
     {
-      "title": "How a new US bill aims to limit chip access for China's AI giants - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T13:30:13+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "How a new US bill aims to limit chip access for China's AI giants  Reuters"
-    },
-    {
       "title": "Egyptian singer Mohamed Mounir, who brought Nubian culture to centre stage, dies at 72 - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdW55ZkNYQ1Y4TlJRbjJEb1pwdmR4RnlPQ0QzelE2NTZZN25UVUdEYzltMjA4dzhHeHNfbWxwWFQtSUVhNUQwZThReTlFa0V2N1RiamNqU1FTeGw5QjVINjdjd0ZUTnM1MzhheFlhWUNXTGVxaVlzcElXMWxPdjZaV2hNWjlpNUxzQ3E3aFQ3U3NSTC1aaE1UOGpPbFZvUGtLRGthVnktNHdSLWZHVTlpNi0zR3dMUE9pa3ZKcklKeTZkZXNrUTZYdw?oc=5",
       "source": "Reuters",
@@ -1383,18 +1551,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default."
-    },
-    {
-      "title": "UK's Burnham says he reassured palace over briefings on King Charles in House of Lords row - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1phNVJIQmRkRUxtOGZ3MGFKSEFHTGVUNG9FUC0tSExYNnVPMkZ0VkdTN1l2TXhVQUxRWU81Nm9Ib3FBU0xDRXRtNVlNRVY0RlpxMU1SUDgySnBQTndnUGlzVk5scHdUVHpheGM5aklDMkRUZUZrQXdSTFM2STFRdy00MlBJRzM2NnlPb25jOEtwUlRTMVRzeUprX2VCX3NIUzRGaE5RMktCM1RTSlZJQ1ZHbDBCbmk1T3VUYzFtdGVHMEk?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T13:08:08+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "UK's Burnham says he reassured palace over briefings on King Charles in House of Lords row  Reuters"
     },
     {
       "title": "EU talks on 'Made in Europe' rules and car CO2 targets collapse - Reuters",
@@ -1541,18 +1697,6 @@
       "description": "Barrick invokes force majeure at Pakistan mine after militant attack  Reuters"
     },
     {
-      "title": "Serbia's former PM Vucevic arrested in corruption investigation - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUFlzWGVYVU1IQWsxUXVFX2xNZ0FxTzRqM1pKNS1JMnE2NkdhRzRma3pnZ0pYSmUzYURGb0doNGViYlM2QnhFX2FSQWQ0a1JWVUZrSXdlRy1zbG5CZDcySHN4c2NsOXJ4RlpaUW1JRjVIbXFRbVNQczRUeExkOEExeTVkaXZMcENsZS05TVA3Q29MRWhmUE1mLUZRRml5aV9NbXpJ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T10:48:57+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Serbia's former PM Vucevic arrested in corruption investigation  Reuters"
-    },
-    {
       "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
       "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
       "source": "CNBC",
@@ -1601,18 +1745,6 @@
       "description": "Poland foils Russian-ordered arson plot in Gdansk  Reuters"
     },
     {
-      "title": "European luxury stocks shed $375 billion in bruising 2026 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXJCTTdyRDNzUHpVaVFlZ1E2eFQ5OXVJd0EtSE9xczEzUmYwMDFaakxKZWVXX3B2QTZVQzJwLTdNQkViM215UVZwLTVlQ2ViNWlWdUdfaVRkT3dLVzd1VzNKVzNHOTFkOUZuaGgxRms2c0hISmdTS0ZmTENXaEhyeGx4dkFxYUpPaE5JSzBFWXpHTm5qdXg1UGR4N3hkbE10QmNLN0lpUXhEN2FjaWdrWVB6d3o?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T09:19:51+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "European luxury stocks shed $375 billion in bruising 2026  Reuters"
-    },
-    {
       "title": "Ukraine regains another 100 sq km on east front, senior commander says - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY0UzOGhrRzY4UDQ1UXg5Y0hkcWdfbmZ5YTVsdXNVdUhlWGhRNkw3LTVJOU13TEpmek5LLTVnYkZlclNfazJfejFtNHJ3UUtUQlE5d2w1a3lCWk5QVUVGVzk5Vkt2R2tjZTVCV1NKd29qV2RELTN0bW1iMTllZGNvWi1pRnhrNVl6TEdsczRYTTBwQ0lUbDF0QUlUX20waTVlU1c1Z2R2SjRfMXdrQXFzQ0M1X2N4a0FIOGtBZnhEbi00SFBTNVB6MQ?oc=5",
       "source": "Reuters",
@@ -1649,90 +1781,6 @@
       "description": "Bodyguards and burner phones: European defense firms step up security over Russia threat  Reuters"
     },
     {
-      "title": "Nigeria's reform-driven revival faces election test - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUhKWlJOdzc4WGU0amU0SjNfdXZDbEZvOC05eGQwNUlzendoOTlGU09tOHpPTHlPYW5kM1J5ekNpaXdaLXdZZFRJSk95X0JZYV95Z196dnVZa0pZQXBJZDZHS281c0pUdlRURjRxY1V1TWM4MmtGbjdTcUlIRXZ2SjE1eDN1ZThBWTc3M05jODJiTTFnSmJDYTY2ZF8wRjRG?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T06:20:17+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Nigeria's reform-driven revival faces election test  Reuters"
-    },
-    {
-      "title": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczhSY3hya1A5c1o5V2ZNR3RKWDhIbmF1UTZHWkMwVEVpMG9SQVcydXQ1aWxEeWs1bkVGUFlkd1VBdWVPcHh5MWVsSWZaSEpqVkFKNGVrS01GVkVsVHE0VVlTTXE4RUphVTVNVEFXbEE5SXdZb0g2bk9DdE01aGZYWnFDcmo3aUhobHg4VlJUV1FnT09GYzhLY3FKa09OUWJvUnkxbW9CNklIMHFRNnF0RlR0dHdORW9Ya0FBS3p2OFJLdVg2RVE?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T05:57:48+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports  Reuters"
-    },
-    {
-      "title": "Four Chinese tech firms seek up to $275 million in Hong Kong IPOs - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRTBVN3ZjMkhGQ2gzVWpjMm12VHJMbHRKajZOSEZfY1NvOFVRbHBqZGw5ei0xMHdDM3V5MllzMTl4a3oyaHR5eG1NM1JrRnZqdDBqbnYxNkxIekYwQkN2YXo0RGtnYldoQjZ3bkQ3b042cDN1OXpMM1ZtbGlJb1lMTE1WLURNVnJndkdsR2FWZVFSM0x3ZkNxQ0hDVDM0WHZhTkMzbjlFSjVjTWZFWlpyRXBiSUJ4SklGdmZkQQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T05:47:04+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Four Chinese tech firms seek up to $275 million in Hong Kong IPOs  Reuters"
-    },
-    {
-      "title": "Australia’s Cyberattacks Are Losing Their Bite for Investors",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-s-cyberattacks-are-losing-their-sting-for-investors",
-      "source": "Bloomberg",
-      "published_at": "2026-12-21T05:37:14+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Australian investors may look past a wave of cyberattacks at some of the nation’s biggest companies, betting that those able to limit the financial fallout will recoup recent share-price losses, according to analysts."
-    },
-    {
-      "title": "Morning Bid: Nvidia aims for sleeper hit of the holidays - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2WnM1YS1uZzFGR04zZFNEdzlCWnVWMVcxZVlFNjlWSW0xOVFWcEJodmhPem1OUVUtOEtjYnM1bVNRWTIwem5HUlJQYU0tT25QOXEyY21uYlZ1MkE3Z1hOY1dwTHp5bkl6REdfeWFidU9NWkxMUXY0NzBzM25tM3M?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T05:34:52+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Morning Bid: Nvidia aims for sleeper hit of the holidays  Reuters"
-    },
-    {
-      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-21T01:06:03+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says  Reuters"
-    },
-    {
-      "title": "SpaceX aborts Starship test flight due to fuel leak",
-      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-      "source": "CNBC",
-      "published_at": "2026-12-20T22:39:30+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "美国",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said."
-    },
-    {
       "title": "Annual defense bill fails for first time in over six decades",
       "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
       "source": "CNBC",
@@ -1755,54 +1803,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million."
-    },
-    {
-      "title": "'Avengers: Doomsday,’ ‘Dune: Part Three’ Lift Box Office to New Weekend Record",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/-avengers-doomsday-at-365-million-sets-opening-weekend-record",
-      "source": "Bloomberg",
-      "published_at": "2026-12-20T16:24:35+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Walt Disney Co.’s Avengers: Doomsday and Dune: Part Three from Skydance Corp.’s Warner Bros. Pictures helped take Hollywood to a record $463.4 million weekend for ticket sales at US and Canadian cinemas, delivering a blockbuster finale to a year that returns the industry to pre-pandemic levels."
-    },
-    {
-      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-      "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-      "source": "CNBC",
-      "published_at": "2026-12-20T12:45:45+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "美国",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps."
-    },
-    {
-      "title": "New Berkshire buys push its Delta stake above 10%",
-      "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-      "source": "CNBC",
-      "published_at": "2026-12-20T12:30:21+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "美国",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30."
-    },
-    {
-      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-      "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-      "source": "CNBC",
-      "published_at": "2026-12-19T14:30:01+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "美国",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others."
     }
   ]
 }
