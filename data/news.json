@@ -1,9 +1,645 @@
 {
-  "updated_at": "2027-01-02T07:31:46.590746+00:00",
+  "updated_at": "2027-01-02T14:49:37.012067+00:00",
   "source": "RSS",
   "total": 150,
   "failed_sources": [],
   "news": [
+    {
+      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T14:44:54+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Trump restarts Iran war with massive strikes, says leader may have been killed  Reuters"
+    },
+    {
+      "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+      "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+      "source": "CNBC",
+      "published_at": "2027-01-02T14:44:45+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "美国",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Tesla's stock is coming off its first annual drop since 2022 as EV competition continues to intensify, particularly in China."
+    },
+    {
+      "title": "Barak: Iran Strikes Unlikely to End Nuclear Program",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/barak-iran-strikes-unlikely-to-end-nuclear-program-video",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T14:27:32+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Former Israeli Prime Minister Ehud Barak tells Bloomberg This Weekend hosts Carol Massar and Nathan Hager that he supports Israel’s decision to renew strikes on Iran but doubts the campaign will eliminate its nuclear program or topple its regime. He warns against a prolonged conflict and emphasizes the need for a diplomatic resolution and a new political framework in the Middle East. (Source: Bloomberg)"
+    },
+    {
+      "title": "Cancian Sees No Clear Path to Ending Iran War",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/cancian-sees-no-clear-path-to-ending-iran-war-video",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T14:16:40+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Mark Cancian, senior adviser at the Center for Strategic and International Studies, tells Bloomberg This Weekend hosts Carol Massar and Nathan Hager that US and Israeli military gains have failed to translate into political concessions from Iran. He discusses the Iranian leadership’s willingness to endure a prolonged conflict, the risks of wider regional escalation and the potential impact on US alliances in the Middle East. (Source: Bloomberg)"
+    },
+    {
+      "title": "Tesla Breaks Annual Record With Strong End-of-Year Car Sales",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/tesla-breaks-its-annual-record-with-strong-end-of-year-car-sales",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T14:05:18+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Tesla Inc. sold 1.84 million cars in 2026, surpassing its previous annual sales record as the continued popularity of the Model Y crossover SUV bolstered the company’s performance in the final months of the year."
+    },
+    {
+      "title": "Iran War Escalation Tests Incoming Democratic Congress",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/iran-war-escalation-tests-incoming-democratic-congress-video",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T14:02:11+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Bloomberg News reporters Jeff Mason and Abeer Abu Omar join Bloomberg This Weekend hosts Carol Massar and Nathan Hager to discuss President Donald Trump’s decision to renew strikes on Iran days before Democrats take control of Congress. They examine the political implications for Trump and Vice President JD Vance, the administration’s military objectives and the risks of Iranian retaliation for regional stability and global energy markets. (Source: Bloomberg)"
+    },
+    {
+      "title": "Louisville rides momentum into clash vs. Stanford - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa2psdEZFRFZhWmgxV2E0Y3FLc1VWb1U0ZmlfZHE5djc5YnY5VVJGTjUwMGl2ZlhhOFdOZS1aaXdyNC1tNUN3QVF6UWNLYmtEenF0M0JjNURaVW5MTGdnODZkclhhMVVtZDNCNnZLTE1yc0laTVlzTXExbEZnTWtmaU8yaWpidU5nQjB6Z3JRaGRPZXF2eGJoSkFEMzBfcnVTV05EeWdqSkZUdmc?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T14:01:25+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Louisville rides momentum into clash vs. Stanford  Reuters"
+    },
+    {
+      "title": "Reaction to renewed US and Israeli strikes on Iran - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T14:01:11+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Reaction to renewed US and Israeli strikes on Iran  Reuters"
+    },
+    {
+      "title": "New Congress to Face Tension with Trump on Deals, Investigations",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/new-congress-to-face-tension-with-trump-on-deals-investigations",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T14:00:00+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "When Democrats take back power in Congress on Jan. 3, they will still need President Donald Trump’s assent to deliver on much of their agenda even as they seek to hold him and his administration accountable at the same time."
+    },
+    {
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "source": "CNBC",
+      "published_at": "2027-01-02T13:49:10+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "美国",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets."
+    },
+    {
+      "title": "Iran Retaliates Across Gulf After Fresh US-Israel Attacks, More",
+      "url": "https://www.bloomberg.com/news/audio/2027-01-02/iran-retaliates-across-gulf-after-fresh-us-israel-attacks-more",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T13:48:58+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Source: Bloomberg, 0:00"
+    },
+    {
+      "title": "Middle East ports order vessels to leave after Iran threats - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T13:44:50+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Middle East ports order vessels to leave after Iran threats  Reuters"
+    },
+    {
+      "title": "EXCLUSIVE: Iran's security chiefs poised to steer war as Khamenei's fate unclear - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T13:42:24+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "EXCLUSIVE: Iran's security chiefs poised to steer war as Khamenei's fate unclear  Reuters"
+    },
+    {
+      "title": "Air travel chaos deepens in Middle East after renewed US-Iran hostilities - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T13:41:42+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Air travel chaos deepens in Middle East after renewed US-Iran hostilities  Reuters"
+    },
+    {
+      "title": "Israel and US Face Questions Over Iran War Objectives",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/israel-and-us-face-questions-over-iran-war-objectives-video",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T13:28:24+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Bloomberg News Middle East reporter Dan Williams joins Bloomberg This Weekend hosts Carol Massar and Nathan Hager from Israel to discuss renewed US and Israeli strikes on Iran and the disruption to daily life across the region. He examines the uncertainty surrounding the fate of Iran’s supreme leader, the allies’ military objectives and questions about what the latest escalation could achieve. (Source: Bloomberg)"
+    },
+    {
+      "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+      "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+      "source": "CNBC",
+      "published_at": "2027-01-02T13:24:12+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "美国",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "In Greg Abel's first year as CEO, Berkshire Hathaway's Class A shares outperformed the S&P 500 index, with dividends included, by 9.1 percentage points."
+    },
+    {
+      "title": "Middle East Hubs (Saudi Arabia, UAE) Face Fresh Shock as Iran War Resumes",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/middle-east-hubs-saudi-arabia-uae-face-fresh-shock-as-iran-war-resumes",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T13:17:21+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "The United Arab Emirates emerged from last year’s war with Iran having absorbed the brunt of Tehran’s attacks, demonstrating an ability to withstand a major security and economic shock. Saudi Arabia initially appeared to come through the conflict in better shape, only to face a fresh security threat as Houthi attacks escalated in the second half of the year."
+    },
+    {
+      "title": "Escalation in Iran Puts 20% of Global Oil Supply at Risk",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/escalation-in-iran-puts-20-of-global-oil-supply-at-risk-video",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T13:14:25+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Bloomberg Economics Chief Emerging Markets Economist Ziad Daoud tells Bloomberg This Weekend hosts Carol Massar and Nathan Hager that renewed US and Israeli strikes on Iran could push oil prices above $100 a barrel, with about 20% of global oil supplies at risk. He discusses how the intensity and duration of the conflict could affect global inflation, economic growth and long-term energy supply strategies. (Source: Bloomberg)"
+    },
+    {
+      "title": "Iran’s Leadership Proves Resilient Amid US Strikes",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/iran-s-leadership-proves-resilient-amid-us-strikes-video",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T13:07:57+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Middle East Institute Senior Fellow Alex Vatanka joins Bloomberg This Weekend hosts Carol Massar and Nathan Hager to discuss why renewed US and Israeli strikes are unlikely to topple Iran’s regime. He examines Tehran’s efforts to exert economic pressure through higher energy prices, the risks of a wider regional conflict and the lack of a clear US strategy. (Source: Bloomberg)"
+    },
+    {
+      "title": "Draco Evolution AI ETF (DRAI.N) | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDUHhocXJiN1hMaGlhOXpocTVNUjhPd20zZ2xNaWNXOTV5S3hOWk4wU1FSR21GM0lHaXZEV0MwNThvVU9CYzlxV1NWNjdENXYwaVZHYXhQRUg?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T13:05:45+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Draco Evolution AI ETF (DRAI.N) | Stock Price & Latest News  Reuters"
+    },
+    {
+      "title": "Supreme Court Gun-Rights Revolution Could Be Losing Momentum",
+      "url": "https://www.bloomberg.com/opinion/articles/2027-01-02/supreme-court-gun-rights-revolution-could-be-losing-momentum",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T13:00:17+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "For the Supreme Court, 2027 is starting to look like the year of the gun. Early last month, the oral argument in the AR-15 case took a surprising and dramatic turn as Chief Justice John Roberts and Justice Amy Coney Barrett pressed counsel to say what forms of regulation would be possible if the court were to hold that the Second Amendment protects possession of the assault rifles. Then, on Dec. 16, the court agreed to hear another gun case, about whether states may prohibit restrictions on larg"
+    },
+    {
+      "title": "Pope Leo and King Charles Bring Ancient Wisdom to AI and Trump",
+      "url": "https://www.bloomberg.com/opinion/newsletters/2027-01-02/pope-leo-and-king-charles-bring-ancient-wisdom-to-ai-and-trump",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T13:00:01+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Pope Leo XIV and King Charles III are using the ancient wisdom of their positions to speak out against the dangers of AI and Trump."
+    },
+    {
+      "title": "Ex-WilmerHale lawyer denies spying for China - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbElfV3kwaDZ1dVg1MktlUlNodkdLbVlKLVhISmg2UzJFU21kTy04R05BQy1xc1BvbURRbGpmaGVKc1RwR1RfT0JNQ1Uyd2xTZjRrdjhmRmV5WnY4ekZkTWt1am9BWmh3WmVSWjE3TWhOdUhGa1dLYUl2bEhWOVdfRGJyd183c3VfSXFJUmpJVG9uSk95ejJhVGs1U2k?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T12:53:43+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Ex-WilmerHale lawyer denies spying for China  Reuters"
+    },
+    {
+      "title": "US Drops ‘Mother of All Bombs’ as Iran War Escalates",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-drops-mother-of-all-bombs-as-iran-war-escalates-video",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T12:51:50+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "US forces dropped a GBU-43/B MOAB bomb on a tiny Iranian island as part of its renewed campaign against Iran, resorting to one of just a few of the aging weapons left in the US arsenal that military experts say likely had little military effect. Becca Wasser and Chris Kennedy of Bloomberg Economics have more. (Source: Bloomberg)"
+    },
+    {
+      "title": "US Drops Biggest Non-Nuclear Bomb in Escalating Iran War, More",
+      "url": "https://www.bloomberg.com/news/audio/2027-01-02/us-drops-biggest-non-nuclear-bomb-in-escalating-iran-war-more",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T12:51:27+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Source: Bloomberg, 0:00"
+    },
+    {
+      "title": "Iran War Escalation Clouds Prospects for Diplomacy",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/iran-war-escalation-clouds-prospects-for-diplomacy-video",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T12:49:27+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Bloomberg Economics Defense Lead Becca Wasser and Economic Statecraft Lead Chris Kennedy join Bloomberg This Weekend hosts Carol Massar and Nathan Hager to discuss renewed US and Israeli strikes on Iran, the prospects for diplomacy and the risks of a prolonged conflict. They examine the potential consequences for US military readiness, global energy markets and the economic stability of Persian Gulf countries. (Source: Bloomberg)"
+    },
+    {
+      "title": "Iran Retaliates Across Gulf After New Wave of US-Israel Attacks",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-retaliates-across-gulf-after-new-wave-of-us-israel-attacks",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T12:45:26+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Iran launched missiles and drones across the Middle East as it retaliated against a fresh wave of US and Israeli airstrikes, a severe escalation in the war after months of stalemate."
+    },
+    {
+      "title": "PODCAST: US and Israel reignite war on Iran - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xNmxGNlVQRUd3UGxaaTlZSzI4bjZ4WWpLTzViYjhHYWJiM3BfNEwyMWhaQWNjY1JtWWtDam94OVV6M0o1SUY3VS04TnNzdzlRTFVlSFlEQ09reDREUFdPbkoxdmlQdUpzMS1lVi1qWlN5RnRoM3U5d000NDA?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T12:40:27+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "PODCAST: US and Israel reignite war on Iran  Reuters"
+    },
+    {
+      "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T12:35:10+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "With strikes on Cuba and Iran Trump looks past risks to his legacy  Reuters"
+    },
+    {
+      "title": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T12:34:25+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions  Reuters"
+    },
+    {
+      "title": "Matcha, Whiskey and Other Drinks We Learn to Love",
+      "url": "https://www.bloomberg.com/news/newsletters/2027-01-02/matcha-whiskey-and-other-drinks-we-learn-to-love",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T12:30:01+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Plus: Extra homes for the extra-wealthy; the best dishes of the year; the flood of family photos."
+    },
+    {
+      "title": "Oil price seen surging towards $100 after US attacks on Iran - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T12:22:35+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Oil price seen surging towards $100 after US attacks on Iran  Reuters"
+    },
+    {
+      "title": "Bangladesh Clashes Kill Nine in Ex-PM Hasina’s Stronghold",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/bangladesh-clashes-kill-nine-in-ex-pm-hasina-s-stronghold",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T12:21:22+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Nine people were killed in clashes between security forces and supporters of ousted Bangladeshi leader Sheikh Hasina in her home district of Gopalganj, days after her failed bid to return from exile."
+    },
+    {
+      "title": "Airlines cancel flights after US-Israeli strikes on Iran - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1htOWtST0FNTUgwaUVLZ0FiazRPTV9xQkxwQkZwUjg0YXlYMXhVaG5RTDh1QVgtZmhRbDRSZUtjV2JWM3NOZUFxSnRDRmd5cF9FUC1pQXpfLVNIWk1pZ0FlLVptMFRZWTVFNGR1R294U1JvSENxUkQtay1lbmoxWjNaaTlmMzJnZ3RwckdLN1FiZDBUTVZid2FveV9uSG54NGNQZFRlM0toVjQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T12:16:52+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Airlines cancel flights after US-Israeli strikes on Iran  Reuters"
+    },
+    {
+      "title": "South Africa sweat on Mulder fitness for decisive test against England - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYUJKNE5kaDRYbmZkcmt3cVAxd1VtOVBNMHgxMVZ5S0Zid1lEX2ptOWJmLWRLNzRZa3NxMmVWc2x0ZmRzMTlBeWUtam12WHI2SkJ1dEF3SXBSNlpRNHVHUC1CYi1DZ0wxMTJZVlR3VF9zaWlWWUpfZWxGOWJNdE01SXJUdTJIRDd4NmY1YVhWT0xSNzZUZDNFQUducFZTeFNieFE?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T11:45:27+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "South Africa sweat on Mulder fitness for decisive test against England  Reuters"
+    },
+    {
+      "title": "IAEA says Iran's Isfahan nuclear complex was hit in attacks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcU9tTmxUT0VkOTBCR3dQODJGV3RVUno2Q284WkhZdkdTMnlFLWV4X3hnc3FjRzdQSm8wT3hxd0kxODcwYWNBU2RVdWJKTVZURFFhNy01MXhWSUdtMmc5MW5rLTFMQ3Y5RHptNWxnR0pzNlZYSXBwT0NfcVh5aFBXMVBVcHNSWUFwZkMxUWlQdmw4WlY1T2RHVmJBY3VZNy1zLUpOeWtSRDlfd21NN3c?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T11:27:37+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "IAEA says Iran's Isfahan nuclear complex was hit in attacks  Reuters"
+    },
+    {
+      "title": "US rapper Kanye West's concert in Abu Dhabi will not take place, organisers say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUm1NcUMxSW9odDFSbTBYVWxOeGZ5S1FOcTIwMlFIQzdSX1o5dlNzN0lGbUQwMW5vaGJRWjZTOWNONnQ5em5OOXJ2b05zaE5BeG80TC1hcU1YdE54QTJxWVJ6ajNtN1R2dmpiOVJfSXl5SWU5Vk1fU1hiRl9JbzNkSmdEYng0VmQtcDliZ29KZ296Q3dOdl9FM3RtYlVlTTlIRmxFY24wejFZRHVBZ1RvcVNUQmw2UXdJUlRrY282WVVGYzgtY0JR?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T11:00:09+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "US rapper Kanye West's concert in Abu Dhabi will not take place, organisers say  Reuters"
+    },
+    {
+      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+      "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+      "source": "CNBC",
+      "published_at": "2027-01-02T10:42:00+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "美国",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman."
+    },
+    {
+      "title": "Air France halts Middle East flights following new Iran strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2k0cGhNQWNITVA4UlhoQTZOa3l0YmpmdnNrWmJqZzJkaHNHNXZVdUR4Ykhqd3JtMXlHb3pxa21MYXVSUUdtNTVibWJhaDJsRDJtdWdrMEFhUjFLRUJEVlpEbXpDTEJvSVl3alA2OXlLOHJTRGl6TTBzV3Q1ZEswTHpaOGZZMHo4dWE5djdoRUxXaUFNMUVZXzhLejhJSjRKOWpGR3ZMd0N4RDBiWWdfbWtzOTQ3TG5v?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T10:40:49+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Air France halts Middle East flights following new Iran strikes  Reuters"
+    },
+    {
+      "title": "Taiwan vice president visited Austria in rare 'cultural diplomacy' trip - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T10:38:51+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Taiwan vice president visited Austria in rare 'cultural diplomacy' trip  Reuters"
+    },
+    {
+      "title": "EU says escalation in the Middle East threatens global peace, urges return to diplomacy - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWXZHcUxZNHBHTUN6cG9xTk1OMDlOMmducGhSSE8yclNpaUtyN1R0b1lwaUFIUV9NbEtVUkJsUVdDQkJ3Z1J1enZMNFlPMXN5QXc0REtzdXhPNmFqaDhBV3hNcGpTYnM2X0ZwSkYxdGpoVVN0ajllMG5jS01qSF8ySi1iN2RNZUJNc3l5UVJ6UHdhM2h6djdJQll2SGhneXBQMkZIcUJZQkliblRFYnBGclFWZzR1NUU2MW12ek5vTWlpdDBHZ1J1R2ZR?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T10:30:53+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "EU says escalation in the Middle East threatens global peace, urges return to diplomacy  Reuters"
+    },
+    {
+      "title": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T10:03:08+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "PODCAST: British tobacco ban, Canada tariffs and AI hacking  Reuters"
+    },
+    {
+      "title": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU1NZzVtS1o4UUpUejRjeUt4WWo3NkF1MlBLY0NVMTZwZW1FMU0tR2pHNkpfQUJZVXNKLVZfQWsteEF5azJ2eHppOWFLQlFCYjFSTWYxU3FJdjZQUW5uSmhWUklTSHo2M2FTY1JBVnZhN0JXMFZBYkZLcTZGV1htTV9PNS1oY1FQdms0a21uN3BNZGVlWUYzNUs0X2NIVGxKQnFLaWQwdExra0ktYXlkdjZocVRsYXh3QTZDb3REd3VLNGFiWWV6amRlUW1SZ2NTS0Rz?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T10:01:09+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy  Reuters"
+    },
+    {
+      "title": "North Korean economy supported by Russia and China ties, but gains are uneven - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T09:16:02+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "North Korean economy supported by Russia and China ties, but gains are uneven  Reuters"
+    },
+    {
+      "title": "US Embassy in Riyadh is hit, no casualties, WSJ reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T09:12:07+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "US Embassy in Riyadh is hit, no casualties, WSJ reports  Reuters"
+    },
+    {
+      "title": "Gulf Energy Producers Suspend Port Operations on Iran Threat",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T09:06:58+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Qatar, Iraq and Oman suspended loading operations at some of their ports following resumption of hostilities in the Iran war that’s plunging oil and gas supply from the region back into crisis."
+    },
+    {
+      "title": "Indonesia's Prabowo plans visit to Reliance refinery in India, Bloomberg News reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcHVJLTREWWxFM29vbmRTWWJiYUhVZTRBZ1ZMZTBpVFREbEFtYURreDllTnkyb1F2OFRPUzFtMS0wVlJQOHB1M2g1LUtPWDZxWk1KS19CdzV4cE1xd2J1MDRnT2NaejMxcC1SYWJITDlHc2dORXVySjJvVkZyV0lweGhPWExjMngwN0ZiT3lyX05MSENWalNPZlowbjdPd2pxOE11THlPUFEtU1M3alRIY0hPbEF1a0sxNDFfSEJUc0otc28?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T08:41:32+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Indonesia's Prabowo plans visit to Reliance refinery in India, Bloomberg News reports  Reuters"
+    },
+    {
+      "title": "Indian federation 'deeply disappointed' by suspension - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHp0S3RhYjk2QzlFeDFMWktaaDhpOU1ZQlhSYWJUYTJpVi1tNXBoVzdpOF8tdkhZUDRXelpadF90ck9zN2dGVmY0SlIyV2lwdzlxMnpWWFA4WGJ5aFBTSlZmTFdtNUFWMVlMVGJodHowMktYd1QwMlNST3dUTnJsc3kxc2p3aDhTeGRSU0NGNng0NGxOanIyRU1pNzVJWDNZ?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T08:28:02+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Indian federation 'deeply disappointed' by suspension  Reuters"
+    },
+    {
+      "title": "One killed, 12 injured by debris from air defence interception in Dubai, media office says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQm9DQUt2cXpNd01HcUlTcXJWS3pOQWtEMW81OTAyT01yUDc5M2pXSXRyQkhra1VWMFgtYUxpS3p6dTZSNFgwZW9NSTNoQWg4S3c5MVFOYUcwa1VyZFBHR3NtbnFhTGtqTzkwcjlBNFRWbzM3YXM5bGhrSGVtWnh1Y00xSURPd1RRMEFyRUE2d2NCZHYwaDRjb244dU4zcVRlUG92VWlzVVVLTEVZU2F3am8xczRudlByUjJFLWNYR1RGY05sdk56a2QxVGJXOVFv?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T08:24:32+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "One killed, 12 injured by debris from air defence interception in Dubai, media office says  Reuters"
+    },
+    {
+      "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T08:22:12+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports  Reuters"
+    },
+    {
+      "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T07:58:45+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility  Reuters"
+    },
+    {
+      "title": "US intelligence chiefs say Iran accelerating chemical weapons development - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-02T07:55:38+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "US intelligence chiefs say Iran accelerating chemical weapons development  Reuters"
+    },
+    {
+      "title": "Hormuz Shipping Halts Again as Iran Threatens Attacks on Energy",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+      "source": "Bloomberg",
+      "published_at": "2027-01-02T07:44:37+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "Shipping through the Strait of Hormuz appeared to be freezing up and several key ports halted loadings of oil and gas as a fresh wave of US and Israeli attacks on Iran brought new danger to energy flows from the Middle East."
+    },
     {
       "title": "Raducanu happy with winning return at United Cup after injury layoff - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMGRTWUV2LXNfRHJLcGZCenczQ3AteHNvamRCV2hIQlFkalZEbV9ELWgySUh3VXcwZXdNVWpYWDdlQzN5cm5lUzgxcUtkZ2s3MUZOaUpLWTVINGktcURwcW05VzF4RlEtZ1ZsVGxOYTIyUlFZLUF6OTNwVlpYTzhmLUcxdkxwSzhPQXBGdElTSlVOMlRNVGZkYkNDSWhlSnBrN3hESlQ0S3FuSFpkVWczWk81aGVuUQ?oc=5",
@@ -17,16 +653,16 @@
       "description": "Raducanu happy with winning return at United Cup after injury layoff  Reuters"
     },
     {
-      "title": "Explosions heard in Tehran after new US, Israeli strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPdnREeXgxVHdTeUxrZTQzVGtzbEtxRVljSGwyR2wwaU1Sc05zajRWM1hyNnhGRXljd3h6MlgyaUxRN1dZNUo5SGRRcUlNMkhaVXVia191eUMtZkZTLWNrWnhfZGtsNmM?oc=5",
+      "title": "South Korea expects limited immediate energy supply impact from Iran war - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDhfMjllR1hkRFZBcjY0cS1lM0JfVDhaXzMxYklNeTdiQXp1VXFSb0R0RkpVSjNrMUFPcUpjdXF4a2dnU21obExxWjBaVkhZSkJ2RDdoVFlvYV9UOEVJdzVfZGRWSW1DWlM4OG1kLXQ3OUlFSDMxcTBsLWtvTkxRa1c5TElvc25lcExPcnJzY1VkV3NQcXU0Ujc4LThGZVN6U01xUFpzUXpaRklZWWN1N2Rmb3RWQnE1QllMczlXS1Q?oc=5",
       "source": "Reuters",
-      "published_at": "2027-01-02T07:13:07+00:00",
+      "published_at": "2027-01-02T07:20:29+00:00",
       "language": "",
       "source_country": "",
       "region": "全球",
       "importance": "待分析",
       "analysis": "待接入AI分析",
-      "description": "Explosions heard in Tehran after new US, Israeli strikes  Reuters"
+      "description": "South Korea expects limited immediate energy supply impact from Iran war  Reuters"
     },
     {
       "title": "US military drops 'mother of all bombs' on IRGC-held Iranian island - Reuters",
@@ -41,28 +677,16 @@
       "description": "US military drops 'mother of all bombs' on IRGC-held Iranian island  Reuters"
     },
     {
-      "title": "Israeli military announces joint campaign with US against Iran - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FTVYzc1kzdTJoSUd0alhLZUtIY2FDeGl2bm9UQTg1blRCSTlRZDVIcWpQZGhFUGc1aFU5YkRBMXctWFZnUmdoZldvcWZzaEFkaE81eVlPa1NzN0NSaWVCSGxKel9kaXc?oc=5",
+      "title": "Explosions heard in Tehran after new US, Israeli strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPdnREeXgxVHdTeUxrZTQzVGtzbEtxRVljSGwyR2wwaU1Sc05zajRWM1hyNnhGRXljd3h6MlgyaUxRN1dZNUo5SGRRcUlNMkhaVXVia191eUMtZkZTLWNrWnhfZGtsNmM?oc=5",
       "source": "Reuters",
-      "published_at": "2027-01-02T07:13:06+00:00",
+      "published_at": "2027-01-02T07:13:07+00:00",
       "language": "",
       "source_country": "",
       "region": "全球",
       "importance": "待分析",
       "analysis": "待接入AI分析",
-      "description": "Israeli military announces joint campaign with US against Iran  Reuters"
-    },
-    {
-      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "source": "CNBC",
-      "published_at": "2027-01-02T07:11:40+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "美国",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets."
+      "description": "Explosions heard in Tehran after new US, Israeli strikes  Reuters"
     },
     {
       "title": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade - Reuters",
@@ -77,52 +701,16 @@
       "description": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade  Reuters"
     },
     {
-      "title": "Latest on US/Israel Strikes on Iran, Top Regime Figures Targeted",
-      "url": "https://www.bloomberg.com/news/audio/2027-01-02/latest-on-us-israel-strikes-on-iran-top-regime-figures-targeted",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T07:05:37+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Source: Bloomberg, 0:00"
-    },
-    {
-      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+      "title": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa3NDT3dEVVhZOXEyVG9xdkNDR0xaYVExc1RDcVdlTE82VTQ3VmF1UWlialVqSGtteWlHSlo3U3IwQ1BFRDhEOGx4VWVyaUJBNTJGM3JPRmFnWWozc0pkSTRuQkVGT0Vaa0IteUhLTnJKN2FWMjEwUy1XZXdmRXA0d1o1ekl4V3VCMTBLR2lRUG9yUkJfRVVYNnJtVGJIbUx0cjBQeEZuVDV5MlB2eG9VRXBWQlhTX0JpUUN3SC1Nei1paWVnbi01Sl93?oc=5",
       "source": "Reuters",
-      "published_at": "2027-01-02T07:02:00+00:00",
+      "published_at": "2027-01-02T06:34:45+00:00",
       "language": "",
       "source_country": "",
       "region": "全球",
       "importance": "待分析",
       "analysis": "待接入AI分析",
-      "description": "Renewed attacks on Iran put fresh upward pressure on oil prices  Reuters"
-    },
-    {
-      "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-02T06:52:17+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "US, Israel strike Iran in major escalation of 10-month-old war  Reuters"
-    },
-    {
-      "title": "US Intelligence chiefs say Iran accelerating chemical-weapons development - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-02T06:37:43+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "US Intelligence chiefs say Iran accelerating chemical-weapons development  Reuters"
+      "description": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports  Reuters"
     },
     {
       "title": "Abu Dhabi reports one person hurt by falling debris on building - Reuters",
@@ -137,18 +725,6 @@
       "description": "Abu Dhabi reports one person hurt by falling debris on building  Reuters"
     },
     {
-      "title": "UN watchdog IAEA seeks nuclear safety information from Iran - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-02T06:17:46+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "UN watchdog IAEA seeks nuclear safety information from Iran  Reuters"
-    },
-    {
       "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
       "source": "Reuters",
@@ -159,18 +735,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond  Reuters"
-    },
-    {
-      "title": "US/Israeli Airstrikes Continue In Iran, Nuclear Sites Hit, More",
-      "url": "https://www.bloomberg.com/news/audio/2027-01-02/us-israeli-airstrikes-continue-in-iran-nuclear-sites-hit-more",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T06:08:06+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Source: Bloomberg, 0:00"
     },
     {
       "title": "Thailand foreign tourist arrivals drop 3.9% in 2026 - Reuters",
@@ -197,30 +761,6 @@
       "description": "NHLPA files grievance on behalf of Lightning F Nikita Kucherov  Reuters"
     },
     {
-      "title": "US, Israel Reignite Iran Conflict: What We Know So Far",
-      "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T05:54:27+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "The US and Israel launched fresh airstrikes across Iran, plunging the region back into turmoil and reigniting a conflict that had failed to force the government in Tehran to capitulate after nearly a year.\n\nPresident Donald Trump said the US had hit Iran in a “missile, aerial, and drone attack, and cited what he called “increasingly brazen conduct” including assassination attempts against him and other officials. (Source: Bloomberg)"
-    },
-    {
-      "title": "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T05:54:12+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Indonesian President Prabowo Subianto plans to visit billionaire Mukesh Ambani’s refinery complex in western India this month as Southeast Asia’s largest economy seeks to secure fuel supplies and deepen economic ties with New Delhi, according to people familiar with the matter."
-    },
-    {
       "title": "Reuters - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNWjlDc215MjZCSUVJaVJVUV9rbUVvZzMxbm1Ha2hKU0QwUWdoank3WUZxakI0VDE1eVdUQWFtek5McTA3VE10cnRKU2N4RDIxcmsxWlN1Ymh1Y0owNFA0azBQemlBMnh0bzZpMEpUUXp4TkF5NTR6S3hERmxNeEdNRVQ5TDBDWHlzdEE3bEgtM2MwMTFrdHlOREs0SDczblBWdEFWdjlqSlJqcGcxWFRZQ09qaHJRRk5ZOTFGYnpTaE4zcmFrdXNaU1pnYkpKRFZJS05BMWFCX2lFb1h1ckRXZFdIaTRqWlpZNUpiTkx0elJ1MUxYcnQxQzBJSlFWc2FoTENRRW1ySDcxb2Nld09nMmJpU2xNOGlIYjlhMW12UWlfZlp0RXFKQy01TGo2Um56NHJnMVRhM3pJM3pKdFhNMUYyNA?oc=5",
       "source": "Reuters",
@@ -245,54 +785,6 @@
       "description": "US restricts China's access to AI chips following Nvidia scandal  Reuters"
     },
     {
-      "title": "UAE Partially Closes Airspace After Iran Conflict Flares Up",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-02/uae-partially-closes-airspace-as-fresh-iran-conflict-breaks-out",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T05:41:13+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "The United Arab Emirates partially closed its airspace for the first time in several months after renewed US and Israel strikes across Iran prompted retaliatory attacks by the Islamic republic, risking renewed disruption to one of the most-used air corridors on the planet."
-    },
-    {
-      "title": "Paul George stars but gets hurt as streaking Celtics top Jazz - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNGViQ2xhUkJudEREeFE0UncwWVlMeVlSd1NFa1hvUWpFS1g3cHd6Sk5PekEyNEU5aU10MHE1dEpDM09Wdm1Fa1ZMQ205UmRoU3VoUzg3MVA2eHNqS3ZDSWdzSGlQZnk5Y19GcnF4alZpandKQjFGRC1ENkc1cjZTZjM3eGlvQVc5dmhGOVFFMnF5ZWtyNmx4YXh2OEctdDg0RFpveGJKcWM0TnhwSFdYSmp0bw?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-02T05:40:24+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Paul George stars but gets hurt as streaking Celtics top Jazz  Reuters"
-    },
-    {
-      "title": "PJ Haggerty, No. 23 Texas A&M ride win streak into SEC opener vs. Auburn - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHFLbWxiLTlsU2t2WmRuWVZMbko0SnlBd2RWZzVXdmhZYlhTV2JxZEtGSC1Tc3dZUll4NW5odUpJNWpNejdackZoc1pOOVk4enJLRHptcW9STmliMFpVbHdyMHZVdk9pa1VLazhBZmtaVGQwUklZTEZXbkEzeHNJMUpWYjlUU081ejN3WXFhOHlIU0tmQmRCV3drZXFSR3NBSDV3N3pVazlTZGxkckFMTXpUcjJ3dW5hQVdNQUU4LWRZNndWSGc?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-02T05:35:37+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "PJ Haggerty, No. 23 Texas A&M ride win streak into SEC opener vs. Auburn  Reuters"
-    },
-    {
-      "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T05:25:12+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Iran said it was banning oil tankers from loading in and around the Persian Gulf and would target ports that violate the directive, escalating the risk for shipping in the region following fresh airstrikes that plunged the region back into crisis."
-    },
-    {
       "title": "JetBlue flight lands in Florida with nose gear up - Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkF5bHdoMXR0a2VpU0liYnYxaU84eElzdEVvRWVWT25rOXA4dHg0UlAyT241VnBPWTZ2S3FLZzlfcThnQTJZUS1CZC1Da2c4b1Z2OUkxUGEzbmZCQ0lpOVdUUjVfbEtiU3dvSmRhY0pvQVNjWjc2UVpYRHFJdHk2Y2lWRF9WbjhtTV9ZbFIzREVrTTdSNzV3eTZ4MkdjYk54VDFxSjZVT0VYZzlUNXc?oc=5",
       "source": "Reuters",
@@ -303,18 +795,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "JetBlue flight lands in Florida with nose gear up  Reuters"
-    },
-    {
-      "title": "New Wave of Attacks on Iran, Iranian Leadership Targeted, More",
-      "url": "https://www.bloomberg.com/news/audio/2027-01-02/new-wave-of-attacks-on-iran-iranian-leadership-targeted-more",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T05:19:52+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Source: Bloomberg, 0:00"
     },
     {
       "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
@@ -329,16 +809,16 @@
       "description": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces  Reuters"
     },
     {
-      "title": "Modi’s India Renewable-Energy Push Is Being Slowed By Criminal Gangs",
-      "url": "https://www.bloomberg.com/news/features/2027-01-02/modi-s-india-renewable-energy-push-is-being-slowed-by-criminal-gangs",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T05:01:17+00:00",
+      "title": "Domain experts: How industry experience can help you land your dream AI job",
+      "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "source": "CNBC",
+      "published_at": "2027-01-02T05:01:01+00:00",
       "language": "",
       "source_country": "",
-      "region": "全球",
+      "region": "美国",
       "importance": "待分析",
       "analysis": "待接入AI分析",
-      "description": "In the Indian heartland, a new class of violent middlemen is shaking down projects — and challenging one of Modi’s signature policies."
+      "description": "AI startups are hiring for industry know-how, not just engineering skills."
     },
     {
       "title": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
@@ -365,18 +845,6 @@
       "description": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports  Reuters"
     },
     {
-      "title": "Dubai airport says some flights are delayed or cancelled - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-02T04:54:19+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Dubai airport says some flights are delayed or cancelled  Reuters"
-    },
-    {
       "title": "- Reuters",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjYXJzNlA0ZUdNdDRiNGRJQzlHYmVQQlhhYVl3OTFaeUd5bEozSGRHZXNLa1lDVHNSUlRQVGdJZHFCcDl2UE5ueA?oc=5",
       "source": "Reuters",
@@ -399,30 +867,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Israel says Iran assault will take time  Reuters"
-    },
-    {
-      "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T04:07:10+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Asian stocks are expected to face a selloff when they open on Monday after the latest US-Israel attack on Iran, and the impact of the strike on the oil market is likely to determine the duration and intensity of the retreat, according to analysts."
-    },
-    {
-      "title": "US and Israel Attack Iran, US Drops MOAB Bomb on Farsi Island",
-      "url": "https://www.bloomberg.com/news/audio/2027-01-02/us-and-israel-attack-iran-us-drops-moab-bomb-on-farsi-island",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T04:05:54+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Source: Bloomberg, 0:00"
     },
     {
       "title": "Surging Lakers look to tighten defense against struggling Bulls - Reuters",
@@ -473,148 +917,16 @@
       "description": "Rose Bowl ticket prices spike after postponement  Reuters"
     },
     {
-      "title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T03:45:19+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "India’s two largest carriers, IndiGo and Air India Ltd., reported disruptions to international flights Saturday as renewed hostilities in the Middle East raised concerns over the safety of millions of Indians living in the region and the country’s energy security."
-    },
-    {
-      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+      "title": "2112.JSFx - | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNazhyMVR3eUFrcUZsZ3h0ZDBlN0NCeWg3OFZ1R1lxcjNSeVBMR1dhU0lQVDhSX3pySGE3cFNCRWc1cjl6cjdIM0treU5wUmVUMmxBTVV2QzhRcVo1TndwQzNWVmtZaC1MdS1jM21taVcwS0k1QXBJWmNOY2NWN20tX05oMzhobm9B?oc=5",
       "source": "Reuters",
-      "published_at": "2027-01-02T03:19:15+00:00",
+      "published_at": "2027-01-02T03:10:09+00:00",
       "language": "",
       "source_country": "",
       "region": "全球",
       "importance": "待分析",
       "analysis": "待接入AI分析",
-      "description": "US-Israel attacks raise question over fate of Iran’s new supreme leader  Reuters"
-    },
-    {
-      "title": "US & Israel Launch Attacks in Iran, US Could Strike Cuba Again",
-      "url": "https://www.bloomberg.com/news/audio/2027-01-02/us-israel-launch-attacks-in-iran-us-could-strike-cuba-again",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T03:10:13+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Source: Bloomberg, 0:00"
-    },
-    {
-      "title": "Heat, Pelicans battle to snap losing streaks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGo4UUc0UUp1MEt2NlI3bFR3NUJTRTdjNFNReUdEUzVxN2dBM1ZfeDlNckRIT0VIcmlNbFdGbVdQczliVExjR3BwTUM4REowck9HRFR4QVF3dmFVNjRIcnpPTURyUjhPaFZxclRDSzNFempaOVRWVHpQSDdmMXZ6TGxMdWZrcGIyVUduZFFObGUtVHdld1JCYUJtS21ZSHNs?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-02T02:36:48+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Heat, Pelicans battle to snap losing streaks  Reuters"
-    },
-    {
-      "title": "Wild score 4 unanswered goals to hand Penguins fifth straight loss - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMWExdW9faG1JR3pXZjBIYjVZZkt0S2JNZS1tVE0xWGZfUGhqS2xVZHl0bHk3YW5GVGFvdDZRQ2hDLVZjdkxwbzZ2YzFWQURla2RYOVJZMFpIVVphYVVrLWRPaGNDU2VOQVpfUGpDWjJtYlJZaGdmMzhUUEJPdWpEdlBtNzFjTTNiN0d1cGdCT2xZUXlPYkF5ZjZZc295SWJNZUxNMGFGQlFTeHdFZGticmhscEUzdw?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-02T02:30:35+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Wild score 4 unanswered goals to hand Penguins fifth straight loss  Reuters"
-    },
-    {
-      "title": "US and Israel Reignite Iran Conflict",
-      "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T02:18:57+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "The US and Israel launched fresh airstrikes across Iran, reigniting a conflict that had thrust the region into turmoil but failed to force the government in Tehran to capitulate after nearly a year. (Source: Bloomberg)"
-    },
-    {
-      "title": "Taiwan vice president made rare visit to Austria, official says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-02T02:06:02+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Taiwan vice president made rare visit to Austria, official says  Reuters"
-    },
-    {
-      "title": "US, Israel Launch Strikes Against Iran, Iran Retaliates, More",
-      "url": "https://www.bloomberg.com/news/audio/2027-01-02/us-israel-launch-strikes-against-iran-iran-retaliates-more",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T01:53:57+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Source: Bloomberg, 0:00"
-    },
-    {
-      "title": "Iranian missiles intercepted in sky over Jerusalem, Tel Aviv - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQbXM5eVprVGZVbWUzczZDanhmblZzMUpMUXJxMFJNTlp6TEQ2MklNRC1kR1hmX3RWMkhkdDFwUzFsbC1TWjdOMF9mNXBRUG8waVhCcE81Y2lkZk9vVUtQTmgyS2RadFE?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-02T01:37:28+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Iranian missiles intercepted in sky over Jerusalem, Tel Aviv  Reuters"
-    },
-    {
-      "title": "North Korean economy supported by Russia and China ties, but gains are uneven - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-02T01:14:45+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "North Korean economy supported by Russia and China ties, but gains are uneven  Reuters"
-    },
-    {
-      "title": "US: Combat Operations Against Iran Ongoing, More",
-      "url": "https://www.bloomberg.com/news/audio/2027-01-02/us-combat-operations-against-iran-ongoing-more",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T01:04:10+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Source: Bloomberg, 0:00"
-    },
-    {
-      "title": "Democrats Say They’ll Try to Curb Trump’s Escalation in Iran",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-02/democrats-says-they-will-try-to-curb-trump-s-escalation-in-iran",
-      "source": "Bloomberg",
-      "published_at": "2027-01-02T00:38:57+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Democrats pledged in the moments after President Donald Trump’s new round of strikes on Iran to curb the White House’s ability to wage war unilaterally once they take control of Congress on Sunday, while casting doubt on the president’s claims underlying the fresh attack."
+      "description": "2112.JSFx - | Stock Price & Latest News  Reuters"
     },
     {
       "title": "Britain advises against travel to Middle Eastern countries - Reuters",
@@ -629,18 +941,6 @@
       "description": "Britain advises against travel to Middle Eastern countries  Reuters"
     },
     {
-      "title": "Ex-WilmerHale lawyer denies spying for China - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbElfV3kwaDZ1dVg1MktlUlNodkdLbVlKLVhISmg2UzJFU21kTy04R05BQy1xc1BvbURRbGpmaGVKc1RwR1RfT0JNQ1Uyd2xTZjRrdjhmRmV5WnY4ekZkTWt1am9BWmh3WmVSWjE3TWhOdUhGa1dLYUl2bEhWOVdfRGJyd183c3VfSXFJUmpJVG9uSk95ejJhVGs1U2k?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-02T00:31:43+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Ex-WilmerHale lawyer denies spying for China  Reuters"
-    },
-    {
       "title": "At least six killed, dozens injured in Bangladesh violence, local media says - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDB4NUlOV0dMNi1mc29jamxNRDhUaVg3amcxUUk4VHJVcHYxeWltcThMM2lHZkJRSktmeXZ0ZXd0Q1NBdDg2dGZwMDhwanBTUXJOZDBxbHFMNzZMVk1oZnVTUHd2TXNGS3YwUkFsV3ZBcUtkVnFUOXM4QVlkMllFbkhneDBPUVBIMWc4VDdnOElrMm5iRHo2eV9jb01jbnFSNjV4RHJiMkw5anpTV0Q4MHJTaUpiNWtxbVNqd2tOYnk?oc=5",
       "source": "Reuters",
@@ -651,6 +951,18 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "At least six killed, dozens injured in Bangladesh violence, local media says  Reuters"
+    },
+    {
+      "title": "121850S.KQ - | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaWV1dzM3bDA1eGo5b3NoWHdyTUF0S3dNcXZpelAwYkVha0VSMjZvcjgxVm5EYUREd1hueDhDMmlRV0F5TjlrTXdmcV9XMkZ4dXNDN05vMExGa08ycDNrRFdtQzdjNk5VVjBZQ3h0cmJ5RVNUNDdiZVZIV0VTc3dKYkdDM2VORk9WTWc?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-01T23:37:43+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "121850S.KQ - | Stock Price & Latest News  Reuters"
     },
     {
       "title": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
@@ -665,16 +977,16 @@
       "description": "Trump says US struck Iran in missile, aerial and drone attack  Reuters"
     },
     {
-      "title": "JetBlue Aircraft’s Nose Gear Collapses on Landing in Florida",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/jetblue-aircraft-s-nose-gear-collapses-on-landing-in-florida",
-      "source": "Bloomberg",
-      "published_at": "2027-01-01T23:25:40+00:00",
+      "title": "600372.SS%09 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lZmNYOGJDTXBGdzdia2xONEM0cThpemN6aE00YW9mcXBzWFBIanA2NmhwZDhqdFRPZUlJVHJLZlRwb0wyRlpJdzMxUFNQa2FjLUw3UUh2ckFTZ0JCWXB6dHg3enhNMGhscklKTE1CSm1Yb3lOYnc?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-01T23:26:18+00:00",
       "language": "",
       "source_country": "",
       "region": "全球",
       "importance": "待分析",
       "analysis": "待接入AI分析",
-      "description": "A JetBlue Airways Corp. jet’s nose gear collapsed while the plane was landing Friday with 141 people aboard at Fort Lauderdale, Florida, temporarily closing the airport and forcing passengers and crew to evacuate on emergency slides."
+      "description": "600372.SS%09  Reuters"
     },
     {
       "title": "At least 31 members of Colombian armed group killed in bombing, president says - Reuters",
@@ -701,16 +1013,16 @@
       "description": "Hungarians hold candlelit vigil for slain Roma girl  Reuters"
     },
     {
-      "title": "Live Updates: US, Israel Launch New Strikes Against Iran",
-      "url": "https://www.bloomberg.com/news/live-blog/2027-01-01/us-israel-launch-strikes-against-iran",
-      "source": "Bloomberg",
-      "published_at": "2027-01-01T23:07:59+00:00",
+      "title": "014710ta.KS - | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd0tPOVo5aXNlMHFDMnA4ZXNFS0hnejIycnVJUENKSkhoM2l3RjZBbTFTMHJhbU0xb3hrRUpBamRLcmFGdFdhTHRHUnZ2bUpDWVd1WVRoRWVac2VOQXBOQWtJdl9YdmgyQUJvNzc3Q18zWmRhNzRiaW02ZmI4dTlRTV85eHAwWHRGbm00?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-01T22:57:43+00:00",
       "language": "",
       "source_country": "",
       "region": "全球",
       "importance": "待分析",
       "analysis": "待接入AI分析",
-      "description": ""
+      "description": "014710ta.KS - | Stock Price & Latest News  Reuters"
     },
     {
       "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
@@ -723,18 +1035,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa  Reuters"
-    },
-    {
-      "title": "US and Israel Reignite Iran Conflict With Wave of Attacks",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
-      "source": "Bloomberg",
-      "published_at": "2027-01-01T22:49:36+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "The US and Israel launched fresh airstrikes across Iran, plunging the region back into turmoil and reigniting a conflict that had failed to force the government in Tehran to capitulate after nearly a year."
     },
     {
       "title": "Struggling Jalen Brunson, Knicks continue road trip vs. Nuggets - Reuters",
@@ -759,6 +1059,30 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "US, Israel launch fresh strikes on Iran, Axios reporter says  Reuters"
+    },
+    {
+      "title": "AMPLxta.SI%5EF14 - | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlJNcU1uVjQ2cUFFYm9FZm96YU9ZaHJ1QzdEWkM3ZTJUSm93UkpQVnZUM0JmYXVvZzZERVJBVE9sSEZCSU51QVgzWlg0SXh3Rm5RVWRaVDN1ZlpLdVRLMlhRblNISUdoNWhMa3Nsd0MxdzFBVFVRRms0TFNvU0Z5RkViblYwMksz?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-01T22:47:38+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "AMPLxta.SI%5EF14 - | Stock Price & Latest News  Reuters"
+    },
+    {
+      "title": "ABEQF.PK%5EH09 - | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdU5oTld1MmpiS2NqQnRfNlNZN1p3WGJkYUs5ZUo3MmdpMmE1X0IzNEVPQmNQY2JOY0pNdU9nTXVtZmtCVm9pWHRmOFFJYV9LYUpYVmdKbWNzOGt1LU0weGxaMXpDeGotUEJ1X2gwWkV5ZHBIVFVoV1JtYkdqWmJSb2xuNWVRM0xRMm54Nw?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-01T22:43:29+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "ABEQF.PK%5EH09 - | Stock Price & Latest News  Reuters"
     },
     {
       "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
@@ -809,16 +1133,16 @@
       "description": "Cuba, Nicaragua depending on China for drone systems, US intelligence says  Reuters"
     },
     {
-      "title": "Dune: Part Three UK premiere in London - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUWpIVmtTVTVENUd3YjN2algxbU9iTGRyVVZtUkJSMzVfSE9rY1dsZGlqS3VKOXFicjFPWDRrSG4za09za1V6YThXV010VExZd3hTRlphZmVqR016enl0Wmo0WmtZT0x3eDNMNkJfcUkzN1dEVzk1WnJkNDdYeW9iXzEySklBSXBaekJEdG00bHhHRzkzeVBqWWxtRQ?oc=5",
+      "title": "- Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON0YtNzg4Nk1fU0M5Q190WkN1WjFMSlQzVkMzUVpYZ1BtRjQ5MHEwU3p2SW5Mb05LOFRXaVctbUJUZ3ZyZTlRLTlxV0xpcnNkY2FiSGlwTDNNV000SUZxdldQRnJfYkx4a013aXA4amFIaWRSX3BtaVNZMVVVUjAyam14Z0ZHdHpSaVMtQUNxNHlZZW5wZElyQ0x1X0d4VUlzcS1pYw?oc=5",
       "source": "Reuters",
-      "published_at": "2027-01-01T22:07:54+00:00",
+      "published_at": "2027-01-01T21:54:31+00:00",
       "language": "",
       "source_country": "",
       "region": "全球",
       "importance": "待分析",
       "analysis": "待接入AI分析",
-      "description": "Dune: Part Three UK premiere in London  Reuters"
+      "description": "Reuters"
     },
     {
       "title": "Palestinians remove floodwater from Nasser hospital following heavy rains, in Khan Younis - Reuters",
@@ -831,6 +1155,42 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Palestinians remove floodwater from Nasser hospital following heavy rains, in Khan Younis  Reuters"
+    },
+    {
+      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "source": "CNBC",
+      "published_at": "2027-01-01T21:01:48+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "美国",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios."
+    },
+    {
+      "title": "015260.KS - | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZERHWEZ2TzRQNWF0NENIYVYyNTN2bEpCazk3NXRjX1RpOTJ4NDJuY0MyN0Y3Q2Q2Rmpad0IwSUVsUU9Ec2J3WFN6cUl2d25ZNkNCMWFPclAzNGJKQU90OFhhNmllcUdyS3dKbFJ6UGMzZU81QjNwRmRtQUxEd2RHR01ZdjZoRFQ0?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-01T20:56:59+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "015260.KS - | Stock Price & Latest News  Reuters"
+    },
+    {
+      "title": "002382.SZh - | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVmJXWFdHMlRkSkh3RDBac2U1YmVfQUFuQmV5R2ppM0NfYWozQXYwTUZOWE1TM0xEM1IzZVZiMHUwSUg5SmhvWXAyOV9ZdF9HWGl4b2xZQ0oxT041MUlWdkVsZVlZQTVtdEVMakVKUEhoQlhTVFY5YXdwUmVVekpsNTBVUjRWYTMwTmc?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-01T20:53:08+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "002382.SZh - | Stock Price & Latest News  Reuters"
     },
     {
       "title": "US strikes stir hopes among Cuban exiles of recovering lost property - Reuters",
@@ -893,18 +1253,6 @@
       "description": "A drone view shows sinkholes exposed near the shore of the Dead Sea, southern Israel  Reuters"
     },
     {
-      "title": "OssiamShillerBarclaysCAPEUSSecValTR UCITS ETF 1CU (EUPC.DE) | Stock Price & Latest News - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRNWh6SkZnNXduU3pMaDlqcjhfQmpheHozWGd3ck9uSFI1S0VuVDJ5RnFLMDluMS1SSGtXNkx6cUxCWWR6VnhHVEZWbkd2alh1bHEwWFVzS2hRSi1xWkF2R3Awczc?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T20:18:11+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "OssiamShillerBarclaysCAPEUSSecValTR UCITS ETF 1CU (EUPC.DE) | Stock Price & Latest News  Reuters"
-    },
-    {
       "title": "Cuba says drones built at bombed military site were strictly for defense - Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
       "source": "Reuters",
@@ -917,16 +1265,40 @@
       "description": "Cuba says drones built at bombed military site were strictly for defense  Reuters"
     },
     {
-      "title": "Lions' Jahmyr Gibbs 'good to go' for showdown vs. Bears - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd3p4YmpUWVFnTHNKb3FuSF9fM0VkaVUzVXg5Z3h0T3Z2UHV4bnVTZnhkWGZJV3h6SEF2cXhIYmJHTTZZVjhuMklUSmJhNVhqQWpzSWFLOElIelFyZUhlTXliQ3VzM3UxSXBPOGtaaTltMHRmeXBsNk91LVBraV9DeVlpWDBBOUxCTEhqdHlRNnV2UFc4cW80?oc=5",
+      "title": "3498.JAX - | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObFZQSHE2b04welRCdEhXeFBRNDYxbGs1ZXl0RllrZGdMOWNFT05vcXA0YW83R0RjUG1xZUFLY1JoOWtGQjdFbTItdzRjcGhaS1BhUUtYVmV3MEVFSWVoZ2pya1FUMmxEa2xVYU9ob3l5c21rV1VSSWM3bUhSOExldWFzRThXYUE?oc=5",
       "source": "Reuters",
-      "published_at": "2027-01-01T19:37:36+00:00",
+      "published_at": "2027-01-01T20:12:11+00:00",
       "language": "",
       "source_country": "",
       "region": "全球",
       "importance": "待分析",
       "analysis": "待接入AI分析",
-      "description": "Lions' Jahmyr Gibbs 'good to go' for showdown vs. Bears  Reuters"
+      "description": "3498.JAX - | Stock Price & Latest News  Reuters"
+    },
+    {
+      "title": "NANX.DF%5EC12 - | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0t6QUYtYnhEZWttQjBia1hCaVlRaUVpa3VpVm94dmlNZkxYWW8wbGlZMlNDQmNacEFrTkFEYVltUHlSdUZ5amxjbGVNQlYxZEFtSkhaN3pUbm1mNzh2V1VGYVJXR0ctajhRTW5jU2Z1RGg5bHgzcG1BV19CczJDYjlJcnFsQnJuUE9YMU9B?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-01T20:06:30+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "NANX.DF%5EC12 - | Stock Price & Latest News  Reuters"
+    },
+    {
+      "title": "DCNNF.PK - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTGZHMlBHSU5FSDAzR190TjBSR1FnQzg3S19rYkhXb01EZUhLN2wwb3ZOd0RnRWRzbTREOWxlOVNfUlpOVVZDLWxXanRiQk1sWmx0VUlSX1pPSG91SnlqQzU0QUlETERfN1UxQmppMmViZzRkcDI2dkRrbk4zM2xHYUVldFlKNnFJQm14eDJjSVhUdw?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-01T19:50:32+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "DCNNF.PK  Reuters"
     },
     {
       "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site - Reuters",
@@ -939,6 +1311,18 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site  Reuters"
+    },
+    {
+      "title": "VIVp.TQ - | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaDE1WktLWFp5SGRKV2FSdTNraVZ6dHRpb3oxLUdkMXRHb242aDdtYUNJTS1YS2puRG1zYW5IQ1RCVVNxRVhXQXNTNHJPNzNZbDlmdlhoZFNuNVFaTTFjUGhoT3dWZGF3V1ZvaWhwaFlhX213VXVTem9ZcTc0ZW01WVJyMDVHdw?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-01T18:50:04+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "VIVp.TQ - | Stock Price & Latest News  Reuters"
     },
     {
       "title": "Incoming US House speaker Jeffries urges AI pause, FT reports - Reuters",
@@ -965,18 +1349,6 @@
       "description": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot  Reuters"
     },
     {
-      "title": "Crimea residents hope for lasting peace in 2027 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rb0Q4dG9iN1JYRjVMZ2ROdmgtRFh1dlhiU2FKMzRvRVRmaHI0T3dzbC1Idi1qMGhpSEJBYlk1Y1NOQXA1NTNjcXFfZzI0R3hqQzYxWVJ2WnVUNVJkRGdlcTFOWFJEWXc?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T18:19:33+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Crimea residents hope for lasting peace in 2027  Reuters"
-    },
-    {
       "title": "California Governor Newsom says he will commute the sentences of 167 death row prisoners - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE1DQ2lmTkxjTnFlemdEWDNWU25yRmNTZjMtNDJrb0JtOTlBb25YRVBZQlFKMGw5QmN5Xzhrc2Y0SDE4ZWh6c2Q5aWM5X3R0WVdRRi1DcE4yLS1xWjdHekNNTm9haGNib3lmUzJYRzRZSElSbEstWnlBZXphdjhhRXN1b1BTYk1HOGxuNlZ0Q3dOTmYxWkpDVW1tWDlGMzZtVEFFbWROa216Q3lkX2VBekR6NzN2VXJtTUdzaE9nSkRHZw?oc=5",
       "source": "Reuters",
@@ -987,6 +1359,18 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "California Governor Newsom says he will commute the sentences of 167 death row prisoners  Reuters"
+    },
+    {
+      "title": "ArcelorMittal Luxembourg SA (LU0006047129.BR) | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnaHp2cndsZ0daODVRSlU3U1NONDdoY1p3RjZFSTFaUDFudEsydzdrS0d3TEQ1RFMzcmZQa1VGZzhwRWNaUHV4dXZwdnlEVkwzQkRJc2lSeC1RNmVVT0FLdldRRnY4dXVqMDJuUkliRmZmX2JUZDlTVlpR?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-01T17:29:26+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "ArcelorMittal Luxembourg SA (LU0006047129.BR) | Stock Price & Latest News  Reuters"
     },
     {
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
@@ -1013,6 +1397,18 @@
       "description": "Storm Eric cuts power to hundreds of thousands in France, disrupts transport  Reuters"
     },
     {
+      "title": "ADARF.PK%5EJ25 - | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRHVVWWJYUnFTSGUyNFhFYW1rR3NuY2FjWlBYUm5BTFlUVUhVenA3bXA2SEhfSlBQRGRzRVVSaWJiS0RjVTJ6VnVZWGR3Nk9WdG5qd3BJRVZlM3RCVDViMWRrcHRqZGVxRlNxLTh4SkxHbFo4TGxmUUJwVDFiYnItdkRmM2pxMWtDcE0zd1NtMA?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-01T16:51:58+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "ADARF.PK%5EJ25 - | Stock Price & Latest News  Reuters"
+    },
+    {
       "title": "Swiatek not putting pressure on herself ahead of career Grand Slam bid at Australian Open - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkk5cjQzYVBQeklLLU5obzVmZjRXZDBNcTJNV2tkaXc5SC0zeXI5WVhYMU1ocWJFRkFDUElnc2t0M1JWbVpfdjRTTUVCUFBDb25xQjRjSVJnSUhILWtSWVFqZkVERXFaTENUeXNfaTJqVXlTLS1YNWlqTjZUMTl4YjUyaUxmXzhjWTJOXzlSX0NKemJ2d2dpUnZWZTVtT0N1UEMza1c5alJqR1lrTnlDTU1UbjIyWEpYSkdRRW9odUttX0NUN3VXWVJR?oc=5",
       "source": "Reuters",
@@ -1037,6 +1433,18 @@
       "description": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share  Reuters"
     },
     {
+      "title": "South Africa ponder one or two spinners for decisive third test v England - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUTRzTGx2cDNkdEI2b011a3o1Mjc5RVJfUm83TWRmU19rdC00Um1ZNTNBNG9SNWpmeTVJTGt5dTVibmVJTG51M0pVU0xtMzQ0Y1ZfNGRkNXAweFpDbnJnMFZ5c3BFTG0yQUpYckdjVHh3VnlnRlBuQWRuSEo0VER3SUJEcG5XRmszZERyZmpvQ29DNG4tMDhIVWZic2VTeHFscThjU183dVNYbTFFdURRT2Jjd1BYTUpHRlZQbw?oc=5",
+      "source": "Reuters",
+      "published_at": "2027-01-01T16:14:28+00:00",
+      "language": "",
+      "source_country": "",
+      "region": "全球",
+      "importance": "待分析",
+      "analysis": "待接入AI分析",
+      "description": "South Africa ponder one or two spinners for decisive third test v England  Reuters"
+    },
+    {
       "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
       "source": "Reuters",
@@ -1047,30 +1455,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure  Reuters"
-    },
-    {
-      "title": "El Niño Storm Overtops Los Angeles Dams, Delays Rose Bowl Game",
-      "url": "https://www.bloomberg.com/news/articles/2027-01-01/tornado-threat-sweeps-los-angeles-with-el-nino-storms-raging",
-      "source": "Bloomberg",
-      "published_at": "2027-01-01T15:58:15+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "The risk of mudslides is continuing to build across Southern California as a massive storm makes its final push across the region, overtopping two Los Angeles-area reservoirs and forcing college football fans to wait an extra day for the annual Rose Bowl playoff game."
-    },
-    {
-      "title": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T15:39:31+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "PODCAST: British tobacco ban, Canada tariffs and AI hacking  Reuters"
     },
     {
       "title": "Pope warns against 'worship of power' in New Year homily - Reuters",
@@ -1121,16 +1505,16 @@
       "description": "Britain becomes first in Europe to enforce generational tobacco sales ban  Reuters"
     },
     {
-      "title": "Biometrics in the Workplace - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUGdPeDIxNmV3V0Y2QTVXRnB1T09iNkltWEF3cWV2ZlMzNDFWaFVZSklZREFmSTdyVlRENFNmMTlTUVFqWndzR2U0SzFpNk5NUFZ4R19uQzJQa2t4elFUV2NPeGZQSjhlcGVkSWZEcXRUTDlIclpLMUdXTmFJbjRXcWRjZjU3VjBqYzVQYkRfTldHLVl3dFh4dHNqVzI?oc=5",
+      "title": "FPHol.PS - | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcDdhTXRWZmVoQTZVMVN1bFRBdndRWG1PMTdMbGN6eXI0ZnNka0ZRYW94X1RyTjEzM1gzbWY5emtFNnFtMVJGNzdJMlA3SHdFWTdPR2pfNWpiZnR2cEV2WFdNbm02VGd4dmh3VTBwRGJwc2N1Qm5qWmMtY0RicWFwelYybnBacTA?oc=5",
       "source": "Reuters",
-      "published_at": "2027-01-01T15:00:08+00:00",
+      "published_at": "2027-01-01T15:03:14+00:00",
       "language": "",
       "source_country": "",
       "region": "全球",
       "importance": "待分析",
       "analysis": "待接入AI分析",
-      "description": "Biometrics in the Workplace  Reuters"
+      "description": "FPHol.PS - | Stock Price & Latest News  Reuters"
     },
     {
       "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - Reuters",
@@ -1145,328 +1529,16 @@
       "description": "Italian utility A2A says customer data stolen in AI-assisted cyberattack  Reuters"
     },
     {
-      "title": "Hidden Leverage: Protecting Secured Recoveries - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2d3OHlUOG5OcHVTaUZ2MFBvR2ktQWtaMWotbjdpNW5vWWNRVjcwMzR5Zy01M0NHX3Z5TlhGYldtVUw3N19HZmNIb0JvWHBkZU5YX1Q5R3dJM3BrXzl5Uk9rMk92ckdmWHlMU2Z1ZnJDUllocHA0Vm1LQUtnV1lvQUs3QV91NmFHc0VYYlVMeVNBekpxX1lSREZEbjY0eTM4LVBQNE5HbVl4OGZBczN2OUlTSTRTNkpkNmcxemxR?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T14:43:35+00:00",
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "source": "CNBC",
+      "published_at": "2027-01-01T08:05:30+00:00",
       "language": "",
       "source_country": "",
-      "region": "全球",
+      "region": "美国",
       "importance": "待分析",
       "analysis": "待接入AI分析",
-      "description": "Hidden Leverage: Protecting Secured Recoveries  Reuters"
-    },
-    {
-      "title": "Barcelona's Lamine Yamal available for Espanyol derby after month out - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQXNlaXFUR25ZNUtQSWVwYVpqTGNkSXMtWDJOLWIwdGpaWmVCRmlCOUFIWGVLSjc5MWpqZno3bnFmVjhDdXUzSnhMczcxZnRHN0tUMEd6LUhCUzRXclVDUExDTWltTmxJbUgtTjZkbTNRVzk3aXVkTnFMMDNxUjFFb3loR3RYRUZRZzNPRjJSbGNxMGFvSnZRZHppTnRBTkRPX2lwVktpdlhwNmpndEUyNEVKdEE?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T14:17:43+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Barcelona's Lamine Yamal available for Espanyol derby after month out  Reuters"
-    },
-    {
-      "title": "Lebanon says 24 security personnel were wounded in New Year's Eve protests - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU5NREhrY2JOY1BObkhvNU10MmtvaU9zeGFNQkxOdkpLYzZCNXBGcUZRUWNURk1Fc1dyR1hNQ1E1NUVwR0RWdEdtSmxiSGhVdU82d0ZzOWdwaDVGYXJUdUhuaGU3eEJ2OUJmTGpybVAzemhUT1VXYjQycThCMmJYbktySklNZ1NvWEk2NXFIWmtOSUxfLTR5ZE4zUVhKSTVnWmxJejcwbWZManRJdHBkdmZoT3ZfQVJMTWhzTFh4N2tCZw?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T14:09:12+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Lebanon says 24 security personnel were wounded in New Year's Eve protests  Reuters"
-    },
-    {
-      "title": "Anthropic to audit data practices, vendor ties after privacy incidents - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T14:07:09+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Anthropic to audit data practices, vendor ties after privacy incidents  Reuters"
-    },
-    {
-      "title": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZXZydlVWZU9oUDFkRzgtNmM1eU85eHkwbmNHdEE4aGtXTFVvQ05XMjVUN1F1d1JUZ1UwR3BqZnhiaTFleGR2Zk1JZE1CaENHenFuZU5qLXhPalRTSTR3eU1XU29XUk1rT2EzZWxsN180?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T13:54:27+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns  Reuters"
-    },
-    {
-      "title": "Pierre Albouy - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NdFJRWjVhQnhBaEEtdVJ5M3pIY2YzV1pJQlRQMmp6ZzZybGQtdVV6WURtVG16QnRCTFpqWEF5cGp0Y0FKNlhBS0o2SGhQaUh0Z2s3UkFpeF95dw?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T12:10:32+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Pierre Albouy  Reuters"
-    },
-    {
-      "title": "Trump-backed Washington golf course wins approval - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ycHZxVXBfWEdKYm11b19fQ3FmbTBwRlRNdW1zZ2JoZDJBbEFTcWlvNFVhbEk5MXJValZXT1VhRF9oTWlkeDJCOFF2cTBGWV9CNjk1bVJkejBvX1ZvUF8wUTJwVVkyU2s?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T12:10:10+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Trump-backed Washington golf course wins approval  Reuters"
-    },
-    {
-      "title": "India cuts windfall tax on diesel exports to zero - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPblMwYXI3d1FkRHV0NmhGMnZnMldoVGdxZTYtOHZ6bmF3MkNQM2V2Y2V0ak1FdHNhTTR0akxrdTdQb01mbXllT3BvWmkycXdrUEZXRmZEbWMwOEx1d2YwUnh4N2dQb2VUZ0JkSDV0Umd1YjduRHpnRGlJeW9DRVNqMDRpaXpSY0l3bnA0Y2JfX1Q3b3ExR3c?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T12:07:20+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "India cuts windfall tax on diesel exports to zero  Reuters"
-    },
-    {
-      "title": "Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0FyUjVvbjdjV1NsMUNYNkFfQ2Y0V0VBM1BqNjJNeGhGYVVsb29BQzFsamV2NlI2NllBU0xHY2psMjNhMlpTTDBOSGFSdE03S1NPSWwxX3dqZlp5ZDNkVzRwWUhyTTI1M2M0aHNPREc5OUkwX1BtYTZCYjE5Umw4MEVlaUEzazRpRExqTDJYYWlTMFJucnV0WWUxQllrTEVzV0ZjSmJQUjVBRnpFUU5WWjJmMzc?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T12:01:44+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Pope Leo urges Mozambique to protect Christians after deadly attacks  Reuters"
-    },
-    {
-      "title": "Binance Wallet suspends crypto relay services after security incident - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1A3Z243Z19fU0Q3N0sxd0FCZ1NsZHVLcEkzOE54c2RDWFRGNEhDbDZ1bHFZZkl6bUtjM19MRmZZNFpDVm1ycm1YbFQxVU5SXzRZVFo4WV9kaFczclh6VEU4R1E4UFFBRFN5OFltN3ZPLUkwODcyQ3YtZkRkaU5xekJycnRFRTAxbWpyR0RiQ2dhMFY4N0Q1SGRkNy1xNlNtcU9WTjJtWmdDbEF6ZWdQNHBEUzVlQ2V3T2lDXzN4OA?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T11:54:25+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Binance Wallet suspends crypto relay services after security incident  Reuters"
-    },
-    {
-      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T11:43:52+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours  Reuters"
-    },
-    {
-      "title": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T11:37:33+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier  Reuters"
-    },
-    {
-      "title": "Foreign buying of Indian bonds jumps 65% in 2026; index inclusion key for 2027 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1N3aWYyekZJMlJINEhySzFoc2VwNXBVWjBKOTIzV0RrQlRVRnpVaDZRQkFNdUJtZUtPc2JjUHphQmxhM1VDQzlZQjNnSzF0ZlZUMWtkUTg4VjJxT3I3cUVqdTNobGZpakNKaE12bU93ejY3Szd5UWFxS1ZWd0ZWMTdROVdBV2R0RUwtU3BMLVA4YTV2cUVqMXpPWm1WV1dHR01lOFFrZURuQ1hYNXNWZjFWdG0?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T11:31:15+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Foreign buying of Indian bonds jumps 65% in 2026; index inclusion key for 2027  Reuters"
-    },
-    {
-      "title": "BYD posts weakest sales growth in six years as competition intensifies - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGVfSzZVNzl6RV9iT0FGVnJpUDkxaWszUmNEY1gwbkEyMGl6MlhsZ1liVmg5VW5NQlFfUTYzY0VlcGU2Ym1SOG9kT21SUlNsNmQ1M2tELThadDdWcGxER1JudXphY0sxRnEtdU5DTm5YcGZjTXk1VV9pSnJ5eVR2OXB4dXRQcDhBamlSRHdxdXprelN5SmZQNml3NW9iRWJZaHYxZm9PSU1yT2NESFdneDRibWlpUEZFNUE?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T11:30:56+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "BYD posts weakest sales growth in six years as competition intensifies  Reuters"
-    },
-    {
-      "title": "India RBI receives $166.88 billion under concessional forex swap schemes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0VBbGJUREVNbjM1NXlYbGtGSnV3VFpLTzhWc2ZtZHY3QUdLMjQ5LVpQUkRJb1JkMk9ZanNObWlOZ3FORDRHQ3ZNZnNGZ3EtX3lxWFdyN2N4MTBrYTdfUDVHREZNUlFqUlFmXzQzTTVpS3lPRkx0WWV0eFlzU082aWtNcDNhQzgwS21sTTVWWWUtM2QwUmozNmtnMW9pdEExSldCSndPQXA3SHZ3bFpWWDN4Y01mdW1EUGc?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T11:29:11+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "India RBI receives $166.88 billion under concessional forex swap schemes  Reuters"
-    },
-    {
-      "title": "Polish MMA fighter Marcin Rozalski found dead at 48 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONjBRcDVvc0ZoUXdtM3FoNmN1aUROazlhR0s3TF9pS0IzTFhlU0htREptdVhTQUE0aXA3U2dZZFBsWFo4dk5adFpzdGVuXzA5TTAxdWZyTXhRZVhYZjRyMDRHZndXU2hVdU4tZjI1ajRtTWdaWE5adWlNRkdYRHJidTBBUGRkdDZ6NWlUc3hXcl8zOWJqX0E?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T11:21:16+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Polish MMA fighter Marcin Rozalski found dead at 48  Reuters"
-    },
-    {
-      "title": "EU opposes any unilateral change across Taiwan Strait, spokesperson says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXpqR182dVFEZVB5ZEVjYjJCMF9tZkp2dkM1ZXVublNBaXdhMWlmSXppWTQ2ZFhCTHlDcHc0M3MzT2ZPLXY4ejZKcE85UFF2S1lIUl9XcTM4SzRxNVJZbV9FTWJjdGtSUElpYzVZa2hMMEhuVXhiMFptZUhYWmt6ZjFFSmp0dVdweGFPLXVkSW9USk9UNzhuX3lJZXpfQ1d6cGJEWkN0TUtEb3JIU2NqblNqVkpJSGtuajk4?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T10:57:43+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "EU opposes any unilateral change across Taiwan Strait, spokesperson says  Reuters"
-    },
-    {
-      "title": "7531.JSD - | Stock Price & Latest News - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fblFsZ2llUWV0cHFaZExseDE3OWRFc0cwVkEzeFc3cW1JcW03em5HWFBCMDRzX255Qk9PTnBVQkhTSHRhaWUwMnFBM1l4alBST1psdm9CQWQ1eXQ5WEFUcWRUc200VmpqclFB?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T10:50:35+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "7531.JSD - | Stock Price & Latest News  Reuters"
-    },
-    {
-      "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T10:46:16+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades  Reuters"
-    },
-    {
-      "title": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T10:28:34+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Indian shares end the week little changed; oil, Fed dent risk appetite  Reuters"
-    },
-    {
-      "title": "Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2M2Njc3NHJpMXcxLWJDMkQ4a3JrR3BSeERhYjNmbHI1TVgtRDNoMl9tYUxQWUZZQXJWSVNvVUE0NFZfTmdPdGFuQnhKTHJRTlVGcTVQTHlMUGxEY3BPYlpaQ2ZvakJ0ekxUT1JWcDBVdlpMZUJMWEotc0swUlJHZzUwX01IcnFVZ3ZCQXMwNnVLZ1g3a3NhLWRJamNRYjJiR3RRLVRWN1lkSkdRVkJtZVBPd3RFdnllWEpJeWRBSnY?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T10:27:14+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi  Reuters"
-    },
-    {
-      "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T10:05:23+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Rupee starts 2027 on the defensive, slips on oil and dollar worries  Reuters"
-    },
-    {
-      "title": "China vows countermeasures over US law banning Chinese cars - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T08:40:18+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "China vows countermeasures over US law banning Chinese cars  Reuters"
-    },
-    {
-      "title": "South Africa and Nigeria usher in New Year with fireworks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tSW00NWQyUUJENWgxRl82cG9iX1RMV0FaeWNMa2lZa19IcTkxamRrN3JyaDkzeDd3ZUQ0MjJTQWozaFJKY055cDN1TWRabU5CbFd5QnhEWDdMZTNlSlJwZGZTLWdMMHM?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T08:12:39+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "South Africa and Nigeria usher in New Year with fireworks  Reuters"
-    },
-    {
-      "title": "AMPYY.AX - | Stock Price & Latest News - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV3Z4ZWN6WTZ0dEM2UWRXSVpsY21oREpPeGxvc09TV29vZ2ZiVTN4Rl9Db0JkOXlTaTNfaEFwMjhtU01ITVpUcGR5SU4wVjV0Mkw4a0hYWGpMb25hVmxUa3ptOVlOanUtM3hiMU5xV0RUa1c0b3E2SWtxVEc5ZWl4cTVRNDlMSjA?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T08:09:14+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "AMPYY.AX - | Stock Price & Latest News  Reuters"
-    },
-    {
-      "title": "4934.JSD - | Stock Price & Latest News - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaGktWlhnUFIwNlQyRXVKTUVYYkpuNDVGS0czUlV1WVZVVTlxZFdUU2JHX0hYYk5tUW03bTlJQ0twQ0RzTU9XN2NqY1dodmd1eFoyQS1CeFZ0UDBRSVB6VUZfYTVkbmVscU1Xb2hnYXA1eWlyTEUtMV9Ta3ZxR05pcmtDQ3NsZVk?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T08:00:25+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "4934.JSD - | Stock Price & Latest News  Reuters"
-    },
-    {
-      "title": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0RRNmV6RWszaUNodTR2QnBHR0ItWVV6aHZBWjJzYVIyYW5zSkI4Sk1Dd1pkdzEtcGxLNlg2SmhTVzZkNGxJYzJHMkRCc1N2NFB3Mi1qVDYzeENRNzNGeERVbUZHN2xvdWJyLWxQTVNLdjFtanVYVlVSWWIxX3VwWnAyZGYycWhIaHRNSE9PanlUZ2FJRjZMR2YzUDZVamlvSlpFUm5n?oc=5",
-      "source": "Reuters",
-      "published_at": "2027-01-01T07:41:43+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "全球",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments  Reuters"
+      "description": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027"
     },
     {
       "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
@@ -1661,18 +1733,6 @@
       "description": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks."
     },
     {
-      "title": "China's factory activity contracts for a third straight month",
-      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-      "source": "CNBC",
-      "published_at": "2026-12-31T02:42:53+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "美国",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction."
-    },
-    {
       "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
       "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
       "source": "CNBC",
@@ -1683,18 +1743,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China."
-    },
-    {
-      "title": "Prediction market traders are split on rate outlook for 2027",
-      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-      "source": "CNBC",
-      "published_at": "2026-12-30T19:47:49+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "美国",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year."
     },
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -1721,18 +1769,6 @@
       "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route."
     },
     {
-      "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
-      "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
-      "source": "CNBC",
-      "published_at": "2026-12-30T18:14:38+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "美国",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs."
-    },
-    {
       "title": "Restaurant bankruptcies hit record high in 2026",
       "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
       "source": "CNBC",
@@ -1745,18 +1781,6 @@
       "description": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData."
     },
     {
-      "title": "Where investors see opportunity in commercial real estate in 2027",
-      "url": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
-      "source": "CNBC",
-      "published_at": "2026-12-30T16:02:34+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "美国",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027."
-    },
-    {
       "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
       "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
       "source": "CNBC",
@@ -1767,30 +1791,6 @@
       "importance": "待分析",
       "analysis": "待接入AI分析",
       "description": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement."
-    },
-    {
-      "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
-      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-      "source": "CNBC",
-      "published_at": "2026-12-30T10:13:40+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "美国",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap."
-    },
-    {
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-      "source": "CNBC",
-      "published_at": "2026-12-30T07:50:23+00:00",
-      "language": "",
-      "source_country": "",
-      "region": "美国",
-      "importance": "待分析",
-      "analysis": "待接入AI分析",
-      "description": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027."
     },
     {
       "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
